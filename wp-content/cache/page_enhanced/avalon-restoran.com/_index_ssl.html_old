@@ -1,0 +1,467 @@
+<!DOCTYPE html>
+<html lang="en-US">
+<head>
+<meta charset="UTF-8">
+<link rel="profile" href="http://gmpg.org/xfn/11">
+<link rel="pingback" href="https://avalon-restoran.com/xmlrpc.php">
+
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+
+	<!-- This site is optimized with the Yoast SEO plugin v14.9 - https://yoast.com/wordpress/plugins/seo/ -->
+	<title>Ресторанно-готельний комплекс &bull; Ресторанно-Готельний комплекс Avalon</title>
+	<meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1" />
+	<link rel="canonical" href="https://avalon-restoran.com/" />
+	<meta property="og:locale" content="en_US" />
+	<meta property="og:type" content="website" />
+	<meta property="og:title" content="Ресторанно-готельний комплекс &bull; Ресторанно-Готельний комплекс Avalon" />
+	<meta property="og:url" content="https://avalon-restoran.com/" />
+	<meta property="og:site_name" content="Ресторанно-Готельний комплекс Avalon" />
+	<meta property="article:publisher" content="https://www.facebook.com/avalon.avalon.796/" />
+	<meta property="article:modified_time" content="2020-09-23T12:29:58+00:00" />
+	<meta property="og:image" content="https://avalon-restoran.com/wp-content/uploads/2020/09/bigZal_1-390x311.jpg" />
+	<meta name="twitter:card" content="summary_large_image" />
+	<script type="application/ld+json" class="yoast-schema-graph">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://avalon-restoran.com/#organization","name":"\u0420\u0435\u0441\u0442\u043e\u0440\u0430\u043d\u043d\u043e-\u0433\u043e\u0442\u0435\u043b\u044c\u043d\u0438\u0439 \u043a\u043e\u043c\u043f\u043b\u0435\u043a\u0441 Avalon","url":"https://avalon-restoran.com/","sameAs":["https://www.facebook.com/avalon.avalon.796/","https://www.instagram.com/_restoran_avalon_/"],"logo":{"@type":"ImageObject","@id":"https://avalon-restoran.com/#logo","inLanguage":"en-US","url":"https://avalon-restoran.com/wp-content/uploads/2020/09/logo_512.png","width":523,"height":512,"caption":"\u0420\u0435\u0441\u0442\u043e\u0440\u0430\u043d\u043d\u043e-\u0433\u043e\u0442\u0435\u043b\u044c\u043d\u0438\u0439 \u043a\u043e\u043c\u043f\u043b\u0435\u043a\u0441 Avalon"},"image":{"@id":"https://avalon-restoran.com/#logo"}},{"@type":"WebSite","@id":"https://avalon-restoran.com/#website","url":"https://avalon-restoran.com/","name":"\u0420\u0435\u0441\u0442\u043e\u0440\u0430\u043d\u043d\u043e-\u0413\u043e\u0442\u0435\u043b\u044c\u043d\u0438\u0439 \u043a\u043e\u043c\u043f\u043b\u0435\u043a\u0441 Avalon","description":"\u0420\u0435\u0441\u0442\u043e\u0440\u0430\u043d\u043d\u043e-\u0413\u043e\u0442\u0435\u043b\u044c\u043d\u0438\u0439 \u043a\u043e\u043c\u043f\u043b\u0435\u043a\u0441 \u0443 \u0412\u0430\u0441\u0438\u043b\u044c\u043a\u043e\u0432\u0456","publisher":{"@id":"https://avalon-restoran.com/#organization"},"potentialAction":[{"@type":"SearchAction","target":"https://avalon-restoran.com/?s={search_term_string}","query-input":"required name=search_term_string"}],"inLanguage":"en-US"},{"@type":"ImageObject","@id":"https://avalon-restoran.com/#primaryimage","inLanguage":"en-US","url":"https://avalon-restoran.com/wp-content/uploads/2020/09/bigZal_1.jpg","width":604,"height":403,"caption":"\u0420\u0435\u0441\u0442\u043e\u0440\u0430\u043d Avalon \u0410\u0432\u0430\u043b\u043e\u043d \u041b\u0438\u0446\u0430\u0440\u0441\u044c\u043a\u0438\u0439 \u0437\u0430\u043b"},{"@type":"WebPage","@id":"https://avalon-restoran.com/#webpage","url":"https://avalon-restoran.com/","name":"\u0420\u0435\u0441\u0442\u043e\u0440\u0430\u043d\u043d\u043e-\u0433\u043e\u0442\u0435\u043b\u044c\u043d\u0438\u0439 \u043a\u043e\u043c\u043f\u043b\u0435\u043a\u0441 &bull; \u0420\u0435\u0441\u0442\u043e\u0440\u0430\u043d\u043d\u043e-\u0413\u043e\u0442\u0435\u043b\u044c\u043d\u0438\u0439 \u043a\u043e\u043c\u043f\u043b\u0435\u043a\u0441 Avalon","isPartOf":{"@id":"https://avalon-restoran.com/#website"},"about":{"@id":"https://avalon-restoran.com/#organization"},"primaryImageOfPage":{"@id":"https://avalon-restoran.com/#primaryimage"},"datePublished":"2020-09-12T12:54:39+00:00","dateModified":"2020-09-23T12:29:58+00:00","inLanguage":"en-US","potentialAction":[{"@type":"ReadAction","target":["https://avalon-restoran.com/"]}]}]}</script>
+	<!-- / Yoast SEO plugin. -->
+
+
+<link rel='dns-prefetch' href='//fonts.googleapis.com' />
+<link rel='dns-prefetch' href='//s.w.org' />
+<link rel="alternate" type="application/rss+xml" title="Ресторанно-Готельний комплекс Avalon &raquo; Feed" href="https://avalon-restoran.com/feed/" />
+<link rel="alternate" type="application/rss+xml" title="Ресторанно-Готельний комплекс Avalon &raquo; Comments Feed" href="https://avalon-restoran.com/comments/feed/" />
+		<script type="text/javascript">
+			window._wpemojiSettings = {"baseUrl":"https:\/\/s.w.org\/images\/core\/emoji\/13.0.0\/72x72\/","ext":".png","svgUrl":"https:\/\/s.w.org\/images\/core\/emoji\/13.0.0\/svg\/","svgExt":".svg","source":{"concatemoji":"https:\/\/avalon-restoran.com\/wp-includes\/js\/wp-emoji-release.min.js?ver=5.5.1"}};
+			!function(e,a,t){var r,n,o,i,p=a.createElement("canvas"),s=p.getContext&&p.getContext("2d");function c(e,t){var a=String.fromCharCode;s.clearRect(0,0,p.width,p.height),s.fillText(a.apply(this,e),0,0);var r=p.toDataURL();return s.clearRect(0,0,p.width,p.height),s.fillText(a.apply(this,t),0,0),r===p.toDataURL()}function l(e){if(!s||!s.fillText)return!1;switch(s.textBaseline="top",s.font="600 32px Arial",e){case"flag":return!c([127987,65039,8205,9895,65039],[127987,65039,8203,9895,65039])&&(!c([55356,56826,55356,56819],[55356,56826,8203,55356,56819])&&!c([55356,57332,56128,56423,56128,56418,56128,56421,56128,56430,56128,56423,56128,56447],[55356,57332,8203,56128,56423,8203,56128,56418,8203,56128,56421,8203,56128,56430,8203,56128,56423,8203,56128,56447]));case"emoji":return!c([55357,56424,8205,55356,57212],[55357,56424,8203,55356,57212])}return!1}function d(e){var t=a.createElement("script");t.src=e,t.defer=t.type="text/javascript",a.getElementsByTagName("head")[0].appendChild(t)}for(i=Array("flag","emoji"),t.supports={everything:!0,everythingExceptFlag:!0},o=0;o<i.length;o++)t.supports[i[o]]=l(i[o]),t.supports.everything=t.supports.everything&&t.supports[i[o]],"flag"!==i[o]&&(t.supports.everythingExceptFlag=t.supports.everythingExceptFlag&&t.supports[i[o]]);t.supports.everythingExceptFlag=t.supports.everythingExceptFlag&&!t.supports.flag,t.DOMReady=!1,t.readyCallback=function(){t.DOMReady=!0},t.supports.everything||(n=function(){t.readyCallback()},a.addEventListener?(a.addEventListener("DOMContentLoaded",n,!1),e.addEventListener("load",n,!1)):(e.attachEvent("onload",n),a.attachEvent("onreadystatechange",function(){"complete"===a.readyState&&t.readyCallback()})),(r=t.source||{}).concatemoji?d(r.concatemoji):r.wpemoji&&r.twemoji&&(d(r.twemoji),d(r.wpemoji)))}(window,document,window._wpemojiSettings);
+		</script>
+		<style type="text/css">
+img.wp-smiley,
+img.emoji {
+	display: inline !important;
+	border: none !important;
+	box-shadow: none !important;
+	height: 1em !important;
+	width: 1em !important;
+	margin: 0 .07em !important;
+	vertical-align: -0.1em !important;
+	background: none !important;
+	padding: 0 !important;
+}
+</style>
+	<link rel='stylesheet' id='wp-block-library-css'  href='https://avalon-restoran.com/wp-includes/css/dist/block-library/style.min.css?ver=5.5.1' type='text/css' media='all' />
+<link rel='stylesheet' id='font-awesome-css'  href='https://avalon-restoran.com/wp-content/plugins/elementor/assets/lib/font-awesome/css/font-awesome.min.css?ver=4.7.0' type='text/css' media='all' />
+<link rel='stylesheet' id='material-icons-css'  href='https://avalon-restoran.com/wp-content/themes/miaittalonni/assets/css/material-icons.min.css?ver=2.2.0' type='text/css' media='all' />
+<link rel='stylesheet' id='magnific-popup-css'  href='https://avalon-restoran.com/wp-content/themes/miaittalonni/assets/css/magnific-popup.min.css?ver=1.0.1' type='text/css' media='all' />
+<link rel='stylesheet' id='jquery-swiper-css'  href='https://avalon-restoran.com/wp-content/themes/miaittalonni/assets/css/swiper.min.css?ver=3.3.0' type='text/css' media='all' />
+<link rel='stylesheet' id='miaittalonni-theme-style-css'  href='https://avalon-restoran.com/wp-content/themes/miaittalonni/style.css?ver=1.0.0' type='text/css' media='all' />
+<link rel='stylesheet' id='cherry-google-fonts-css'  href='//fonts.googleapis.com/css?family=Roboto%3A300%7CMontserrat%3A400%2C500%2C700%7CSatisfy%3A400%7CPhilosopher%3A400&#038;subset=latin&#038;ver=5.5.1' type='text/css' media='all' />
+<link rel='stylesheet' id='elementor-icons-css'  href='https://avalon-restoran.com/wp-content/plugins/elementor/assets/lib/eicons/css/elementor-icons.min.css?ver=5.9.1' type='text/css' media='all' />
+<link rel='stylesheet' id='elementor-animations-css'  href='https://avalon-restoran.com/wp-content/plugins/elementor/assets/lib/animations/animations.min.css?ver=3.0.9' type='text/css' media='all' />
+<link rel='stylesheet' id='elementor-frontend-legacy-css'  href='https://avalon-restoran.com/wp-content/plugins/elementor/assets/css/frontend-legacy.min.css?ver=3.0.9' type='text/css' media='all' />
+<link rel='stylesheet' id='elementor-frontend-css'  href='https://avalon-restoran.com/wp-content/plugins/elementor/assets/css/frontend.min.css?ver=3.0.9' type='text/css' media='all' />
+<link rel='stylesheet' id='elementor-post-5-css'  href='https://avalon-restoran.com/wp-content/uploads/elementor/css/post-5.css?ver=1600356461' type='text/css' media='all' />
+<link rel='stylesheet' id='elementor-global-css'  href='https://avalon-restoran.com/wp-content/uploads/elementor/css/global.css?ver=1600356462' type='text/css' media='all' />
+<link rel='stylesheet' id='elementor-post-235-css'  href='https://avalon-restoran.com/wp-content/uploads/elementor/css/post-235.css?ver=1600864232' type='text/css' media='all' />
+<link rel='stylesheet' id='google-fonts-1-css'  href='https://fonts.googleapis.com/css?family=Philosopher%3A100%2C100italic%2C200%2C200italic%2C300%2C300italic%2C400%2C400italic%2C500%2C500italic%2C600%2C600italic%2C700%2C700italic%2C800%2C800italic%2C900%2C900italic%7CRoboto+Slab%3A100%2C100italic%2C200%2C200italic%2C300%2C300italic%2C400%2C400italic%2C500%2C500italic%2C600%2C600italic%2C700%2C700italic%2C800%2C800italic%2C900%2C900italic%7CRoboto%3A100%2C100italic%2C200%2C200italic%2C300%2C300italic%2C400%2C400italic%2C500%2C500italic%2C600%2C600italic%2C700%2C700italic%2C800%2C800italic%2C900%2C900italic&#038;ver=5.5.1' type='text/css' media='all' />
+<script type='text/javascript' src='https://avalon-restoran.com/wp-includes/js/jquery/jquery.js?ver=1.12.4-wp' id='jquery-core-js'></script>
+<link rel="https://api.w.org/" href="https://avalon-restoran.com/wp-json/" /><link rel="alternate" type="application/json" href="https://avalon-restoran.com/wp-json/wp/v2/pages/235" /><link rel="EditURI" type="application/rsd+xml" title="RSD" href="https://avalon-restoran.com/xmlrpc.php?rsd" />
+<link rel="wlwmanifest" type="application/wlwmanifest+xml" href="https://avalon-restoran.com/wp-includes/wlwmanifest.xml" /> 
+<meta name="generator" content="WordPress 5.5.1" />
+<link rel='shortlink' href='https://avalon-restoran.com/' />
+<link rel="alternate" type="application/json+oembed" href="https://avalon-restoran.com/wp-json/oembed/1.0/embed?url=https%3A%2F%2Favalon-restoran.com%2F" />
+<link rel="alternate" type="text/xml+oembed" href="https://avalon-restoran.com/wp-json/oembed/1.0/embed?url=https%3A%2F%2Favalon-restoran.com%2F&#038;format=xml" />
+		<script>
+			document.documentElement.className = document.documentElement.className.replace( 'no-js', 'js' );
+		</script>
+				<style>
+			.no-js img.lazyload { display: none; }
+			figure.wp-block-image img.lazyloading { min-width: 150px; }
+							.lazyload, .lazyloading { opacity: 0; }
+				.lazyloaded {
+					opacity: 1;
+					transition: opacity 400ms;
+					transition-delay: 0ms;
+				}
+					</style>
+		<style>.showcase-active .header-wrapper { background-image: url( https://avalon-restoran.com/wp-content/uploads/2020/09/headerBackground.jpg ); }body.error404 { background-image: url( https://avalon-restoran.com/wp-content/themes/miaittalonni/assets/images/bg_404.jpg ); }</style><style type="text/css">.recentcomments a{display:inline !important;padding:0 !important;margin:0 !important;}</style><link rel="icon" href="https://avalon-restoran.com/wp-content/uploads/2020/09/cropped-logo_100-32x32.png" sizes="32x32" />
+<link rel="icon" href="https://avalon-restoran.com/wp-content/uploads/2020/09/cropped-logo_100-192x192.png" sizes="192x192" />
+<link rel="apple-touch-icon" href="https://avalon-restoran.com/wp-content/uploads/2020/09/cropped-logo_100-180x180.png" />
+<meta name="msapplication-TileImage" content="https://avalon-restoran.com/wp-content/uploads/2020/09/cropped-logo_100-270x270.png" />
+<style type="text/css">/* #Typography */body{font-style: normal;font-weight: 300;font-size: 18px;line-height: 1.75;font-family: Roboto, sans-serif;letter-spacing: 0px;text-align: left;color: #343434;}h1 {font-style: normal;font-weight: 400;font-size: 30px;line-height: 1.4;font-family: Montserrat, sans-serif;letter-spacing: 0px;text-align: inherit;color: #343434;}h2 {font-style: normal;font-weight: 300;font-size: 29px;line-height: 1.4137931;font-family: Roboto, sans-serif;letter-spacing: 0px;text-align: inherit;color: #343434;}h3 {font-style: normal;font-weight: 300;font-size: 24px;line-height: 1.458333;font-family: Roboto, sans-serif;letter-spacing: 0px;text-align: inherit;color: #343434;}h4 {font-style: normal;font-weight: 300;font-size: 20px;line-height: 1.5;font-family: Roboto, sans-serif;letter-spacing: 0px;text-align: inherit;color: #343434;}h5 {font-style: normal;font-weight: 400;font-size: 18px;line-height: 1.55555555;font-family: Montserrat, sans-serif;letter-spacing: 0px;text-align: inherit;color: #343434;}h6 {font-style: normal;font-weight: 300;font-size: 18px;line-height: 1.55555555;font-family: Roboto, sans-serif;letter-spacing: 0px;text-align: inherit;color: #343434;}@media (min-width: 992px) {h1 { font-size: 30px; }h2 { font-size: 29px; }h3 { font-size: 24px; }h4 { font-size: 20px; }}a,h1 a:hover,h2 a:hover,h3 a:hover,h4 a:hover,h5 a:hover,h6 a:hover { color: #ff8400; }a:hover { color: #343434; }/* #Invert Color Scheme */.invert { color: #fff; }.invert h1 { color: #fff; }.invert h2 { color: #fff; }.invert h3 { color: #fff; }.invert h4 { color: #fff; }.invert h5 { color: #fff; }.invert h6 { color: #fff; }.invert a { color: #fff; }.invert a:hover { color: #ff8400; }.invert a[href*="tel:"],.invert a[href*="mailto:"] {color: #343434;}.invert a[href*="tel:"]:hover,.invert a[href*="mailto:"]:hover {color: #ff8400;}/* #Layout */@media (min-width: 1200px) {.container {max-width: 1200px;}}/*404*/body.error404{background-color: #000000;background-repeat: no-repeat;background-position: center top;background-attachment: scroll;}/* Text colors */.accent-color-1 {color: #ff8400;}.accent-color-2 {color: #343434;}.accent-color-3 {color: #f7f7f7;}.site-content .mprm-container.mprm-shortcode-categories.mprm-view-grid .mprm-menu-category .mprm-link .mprm-category-content .mprm-title:after {background-color: #ff8400;}.entry-content #tm_builder_outer_content .tm_pb_promo_description h2 {color: #ff8400;}.site-content .mprm-container.mprm-shortcode-items.mprm-view-grid .mprm_thumb_wrap .mprm-tags a {color: #fff;background-color: #ff8400;}.tm_pb_testimonial_author_info p {color: #bdbdbd;}.entry-content #tm_builder_outer_content .tm-pb-contact-message {color: #343434;}/* #Elements */blockquote {color: #343434;font-family: Montserrat, sans-serif;}blockquote cite{color: #bdbdbd;font-family: Roboto, sans-serif;}blockquote cite a{color: #ff8400;}blockquote a:hover {color: #343434;}code {color: #fff;background: #ff8400;font-style: normal;font-weight: 300;font-size: 18px;line-height: 1.75;font-family: Roboto, sans-serif;}/*List*/.entry-content ol >li:before{color: #343434;font-family: Montserrat, sans-serif;}.entry-content dl dt{font-family: Montserrat, sans-serif;color: #343434;}/* #Header */.header-wrapper {background-color: #343434;background-image: url(https://avalon-restoran.com/wp-content/uploads/2020/09/headerBackground3-scaled.jpg);background-repeat: no-repeat;background-position: center top;background-attachment: fixed;}.isStuck {background-color: #343434;}/* ##Logo */.site-logo{font-style: normal;font-weight: 400;font-size: 30px;font-family: Philosopher, sans-serif;}.site-logo a,.site-logo__link:hover{color: #343434;}.invert .site-logo a,.invert .site-logo__link:hover{color: #fff;}/* ##Top Panel */.top-panel {background-color: #f7f7f7;}.invert .info-block {color: #343434;}.info-block .fa,.info-block .material-icon {color: #ff8400;}.invert .info-block .fa,.invert .info-block .material-icon {color: #ff8400;}/* ##Showcase panel */.showcase-active .header-wrapper{background-color: #000000;background-repeat: no-repeat;background-position: center top;background-attachment: scroll;}.showcase-active .header-wrapper:before {background-color: rgba(0,0,0,0.3);}.showcase-panel__title {font-style: normal;font-weight: 400;font-size: 63px;line-height: 1.2;font-family: Satisfy, handwriting;letter-spacing: 0px;color: #ffffff;text-transform: none;}.showcase-panel__subtitle {font-style: normal;font-weight: 500;font-size: 23px;line-height: 1.3;font-family: Montserrat, sans-serif;color: #ffffff;text-transform: none;}.showcase-panel__description {font-size: 25px;color: #ffffff;}@media (min-width: 768px) {.showcase-panel__title{font-size: 80px;}.showcase-panel__subtitle {font-size: 36px;letter-spacing: 0px;}}/* #Search Form */input.search-form__field,.top-panel input.search-form__field,.invert.top-panel input.search-form__field{background-color: #f7f7f7;}.invert input.search-form__field {background-color: #fff;}.search-form__submit{color: #343434;}.search-form__submit:hover,.invert .search-form__submit{color: #ff8400;}.invert .search-form__submit:hover {color: #343434;}.search-form__field,.top-panel .search-form__field,.invert.top-panel .search-form__field {color: #343434;}.invert .search-form__field {color: #343434;}.top-panel .search-form__submit,.invert.top-panel .search-form__submit{color: #343434;}.top-panel .search-form__submit:hover,.invert.top-panel .search-form__submit:hover{color: #ff8400;}.search-form__field::-webkit-input-placeholder { color: #bdbdbd; }.search-form__field::-moz-placeholder { color: #bdbdbd; }.search-form__field:-moz-placeholder { color: #bdbdbd; }.search-form__field:-ms-input-placeholder { color: #bdbdbd; }/* #Comment, Contact, Password Forms */button,input[type='button'],input[type='reset'],input[type='submit']{font-family: Montserrat, sans-serif;}.comment-form .submit,.wpcf7-submit,.post-password-form label + input {font-family: Montserrat, sans-serif;color: #fff;background-color: #ff8400;border-color: #ff8400;}.comment-form .submit:hover,.wpcf7-submit:hover,.post-password-form label + input:hover {color: #fff;background-color: rgb(232,109,0);border-color: rgb(232,109,0);}.comment-form .submit:focus,.wpcf7-submit:focus,.post-password-form label + input:focus {box-shadow: 0 0 10px #ff8400;}/* #Input Placeholders */::-webkit-input-placeholder { color: #343434; }::-moz-placeholder{ color: #343434; }:-moz-placeholder{ color: #343434; }:-ms-input-placeholder{ color: #343434; }/* #Social */.social-list a::before{background: transparent;color: #343434;}.social-list a:hover::before{background: #343434;color: #fff;}.invert .social-list a:hover::before{background: #ff8400;color: #343434;}/*#Share list*/.share-btns__link{color: #bdbdbd}.share-btns__link:hover{color: #ff8400;}/* #Main Menu */.main-navigation .menu > li > a,.footer-menu .footer-menu__items> li > a{font-family: Montserrat, sans-serif;color: #343434;}.invert .main-navigation .menu > li > a,.invert .footer-menu .footer-menu__items> li > a{color: #fff;}.main-navigation .menu > li > a:hover,.main-navigation .menu > li.menu-hover > a,.main-navigation .menu > li.current_page_item > a,.main-navigation .menu > li.current_page_ancestor > a,.main-navigation .menu > li.current-menu-item > a,.main-navigation .menu > li.current-menu-ancestor > a,.footer-menu .footer-menu__items > li > a:hover,.footer-menu .footer-menu__items > li.menu-hover > a,.footer-menu .footer-menu__items > li.current_page_ancestor > a,.footer-menu .footer-menu__items > li.current_menu_ancestor > a,.footer-menu .footer-menu__items > li.current-menu-item > a,.footer-menu .footer-menu__items > li.current_page_item > a{color: #ff8400;}/*sub-menu*/.main-navigation .sub-menu {background: rgb(43,43,43);}.main-navigation .menu > li > .sub-menu{background: #343434;}.main-navigation ul ul a {color: #fff;}.main-navigation .sub-menu > li > a:hover,.main-navigation .sub-menu > li.menu-hover > a,.main-navigation .sub-menu > li.current_page_item > a,.main-navigation .sub-menu > li.current_page_ancestor > a,.main-navigation .sub-menu > li.current-menu-item > a,.main-navigation .sub-menu > li.current-menu-ancestor > a {color: #ff8400;}/*menu-item desc*/.menu-item__desc {font-family: Roboto, sans-serif;}.sub-menu .menu-item__desc {color: #fff;}/*mobile menu*/@media (max-width: 767px) {.main-navigation .menu,.main-navigation .menu::before{background: #343434;}.main-navigation .menu li .sub-menu{background: rgb(43,43,43);}}/* #Footer Menu */.footer-menu__items li.current-menu-item a,.footer-menu__items li.current_page_item a {/*color: #343434;*/}/* #Entry Meta */.sticky__label{color: #fff;background-color: #ff8400;}.format-link.no-thumb .sticky__label,.format-link.no-thumb .sticky__label:before{background-color: #343434;}.post__cats{color: #ff8400;}.post__cats a,#tm_builder_outer_content .custom-posts .post__cats a{font-family: Montserrat, sans-serif;background: #ff8400;color: #fff;border-color: #ff8400;}#tm_builder_outer_content .custom-posts .post__cats a:hover,.post__cats a:hover{background: #fff;color: #343434}.invert .post__cats a:hover{background-color: transparent;color: #fff;}.entry-meta .material-icons,.post__tags .material-icons,.post__cats .material-icons,.entry-meta .fa,.post__tags .fa,.post__cats .fa{color: #ff8400;}.post__date a,.posted-by a:hover,.post__comments a:hover,.post__comments a:hover i{color: #343434;}.post__date a:hover{color: #ff8400;}.post__tags a,#tm_builder_outer_content .custom-posts .post__tags a{font-family: Montserrat, sans-serif;border-color: #ff8400;color: #343434;background-color: #fff;}.post__tags a:hover,#tm_builder_outer_content .custom-posts .post__tags a:hover,.invert .post__tags a:hover{border-color: #ff8400;background-color: #ff8400;color: #fff;}.invert .post__tags a{background-color: transparent;color: #fff;}/* #Post Format */.format-quote .post-quote{background: #343434;}.format-quote .post-quote blockquote{color: #fff;}.format-quote .post-quote blockquote a:hover{color: #fff;}.post-thumbnail__format-link{background-color: #ff8400;}.post-format-link,.post-format-link:hover{color: #fff;}/* #Author Bio */.post-author__holder {background-color: #343434;}/* #Comments*/.comment-form__input-title {color: #343434;}.comment-metadata .fn{color: #ff8400;}.comment-date {color: #343434;}.comment-date:hover {color: #ff8400;}.comment-reply-link{font-family: Montserrat, sans-serif;}.comment-content{color: #343434;}#cancel-comment-reply-link {color: #ff8400;}#cancel-comment-reply-link:hover {color: #343434;}.comment-respond {background: #f7f7f7;}/* #Swiper */.swiper-slide:hover {background-color: rgba(255,132,0,0.1);}.swiper-pagination-bullet {background-color: #ff8400;}.swiper-button-next,.swiper-button-prev {color: #343434;background-color: #fff;}.swiper-button-next:not(.swiper-button-disabled):hover,.swiper-button-prev:not(.swiper-button-disabled):hover{color: #ff8400;}/* #Paginations */.page-numbers,.page-links .page-links__item{font-style: normal;font-weight: 700;font-size: 16px;line-height: 1.5;font-family: Montserrat, sans-serif;letter-spacing: 0px;color: #343434;}a.page-numbers:hover,.page-numbers.current,.page-links a:hover .page-links__item,.page-links > .page-links__item {color: #ff8400;}.page-numbers.next,.page-numbers.prev {color: #ff8400;}.page-numbers.next:hover,.page-numbers.prev:hover {color: #343434;}/* #Post-navigation */.comment-navigation a,.posts-navigation a,.post-navigation a{font-style: normal;font-weight: 700;font-size: 16px;line-height: 1.5;font-family: Montserrat, sans-serif;letter-spacing: 0px;}/* #Breadcrumbs */.breadcrumbs__item {font-style: normal;font-weight: 300;font-size: 13px;line-height: 1.5;font-family: Roboto, sans-serif;letter-spacing: 0px;color: #bdbdbd;}/* #Footer */.footer-container {background-color: #3e3e3e;}.footer-area-wrap,.footer-top{background-color: #343434;}.invert .site-info,.invert .site-info a{color: #fff;}.invert .site-info a:hover {color: #ff8400}.footer-container .social-list a::before {color: #fff;background-color: #343434;}/* #ToTop button */#toTop {background: #3e3e3e;color: #bdbdbd;}#toTop:hover {color: #fff;background-color: #ff8400;}/* #Page Preloader */.page-preloader-cover .dot1,.page-preloader-cover .dot2 {background-color: #ff8400;}/* #Button Appearance Styles (regular scheme) */.btn-link,.btn {font-family: Montserrat, sans-serif;}.btn:focus {box-shadow: 0 0 10px #ff8400;}.btn.btn-default,.btn.btn-primary,.btn.btn-secondary,.btn.btn-default:hover,.btn.btn-primary:hover,.btn.btn-secondary:hover {color: #fff;}.btn.btn-default,.entry-content #tm_builder_outer_content .btn.btn-default {background-color: transparent;border-color: #ff8400;color: #ff8400;}.btn.btn-default:hover,.entry-content #tm_builder_outer_content .btn.btn-default:hover {background-color: rgb(232,109,0);border-color: rgb(232,109,0);}.btn.btn-primary,.entry-content #tm_builder_outer_content .btn.btn-primary{background-color: #ff8400;border-color: #ff8400;}.btn.btn-primary:hover,.entry-content #tm_builder_outer_content .btn.btn-primary:hover{background-color: rgb(232,109,0);border-color: rgb(232,109,0);}.entry-content #tm_builder_outer_content .btn.btn-secondary,.btn.btn-secondary{background-color: #343434;border-color: #343434;}.btn.btn-secondary:hover,.entry-content #tm_builder_outer_content .btn.btn-secondary:hover{background-color: rgb(232,109,0);border-color: rgb(232,109,0);}/* #Button Appearance Styles (invert scheme) */.invert .btn.btn-default {}.invert .btn.btn-default:hover {}.invert .btn.btn-primary {}.invert .btn.btn-primary:hover {}.invert .btn.btn-secondary {background-color: transparent;border-color: #ff8400;}.invert .btn.btn-secondary:hover {background-color: rgb(232,109,0);border-color: rgb(232,109,0);}#tm_builder_outer_content h1 a:hover,#tm_builder_outer_content h2 a:hover,#tm_builder_outer_content h3 a:hover,#tm_builder_outer_content h4 a:hover,#tm_builder_outer_content h5 a:hover,#tm_builder_outer_content h6 a:hover { color: #ff8400; }/* #Slider */.entry-content #tm_builder_outer_content .tm-pb-slider-arrows {color: #343434;}.entry-content #tm_builder_outer_content .tm-pb-arrow-prev:hover,.entry-content #tm_builder_outer_content .tm-pb-arrow-next:hover {color: #fff !important;background-color: #ff8400;}/* #Call to action */.entry-content #tm_builder_outer_content .tm_pb_promo{color: #343434;}/* #Button */.entry-content #tm_builder_outer_content .tm_pb_button{font-family: Montserrat, sans-serif;}.entry-content #tm_builder_outer_content .tm_pb_button,.entry-content #tm_builder_outer_content .tm_pb_button.tm_pb_more_button,.entry-content #tm_builder_outer_content .tm_pb_button.tm_pb_promo_button,.entry-content #tm_builder_outer_content .tm_pb_button:hover,.entry-content #tm_builder_outer_content .tm_pb_button:hover::after{color: #fff;}.entry-content #tm_builder_outer_content .tm_pb_button,.entry-content #tm_builder_outer_content .tm_pb_button.tm_pb_more_button,.entry-content #tm_builder_outer_content .tm_pb_button.tm_pb_promo_button{background-color: #ff8400;border-color: #ff8400;}.entry-content #tm_builder_outer_content .tm_pb_button:hover{background-color: rgb(232,109,0);border-color: rgb(232,109,0);}.entry-content #tm_builder_outer_content .tm_pb_button:focus {box-shadow: 0 0 10px #ff8400;}/* #Testimonial*//* #Brurb*/.entry-content #tm_builder_outer_content .custom-hover-1::after{background-color: #ff8400;}.entry-content #tm_builder_outer_content .tm_pb_blurb h4{font-family: Montserrat, sans-serif;}/* Person */.entry-content #tm_builder_outer_content .tm_pb_member_position{color: #bdbdbd;}.entry-content #tm_builder_outer_content .tm_pb_team_member_description {color: #343434;}.entry-content #tm_builder_outer_content .tm_pb_member_social_links a {color: #bdbdbd;}.entry-content #tm_builder_outer_content .tm_pb_member_social_links a:hover {color: #ff8400;}/* Toggle - Accordion */.entry-content #tm_builder_outer_content .tm_pb_toggle.tm_pb_toggle_close {background-color: #f7f7f7;}.entry-content #tm_builder_outer_content .tm_pb_toggle_title{font-style: normal;font-weight: 300;font-size: 18px;line-height: 1.55555555;font-family: Roboto, sans-serif;letter-spacing: 0px;color: #343434;}.entry-content #tm_builder_outer_content .tm_pb_toggle_content {color: #343434;}/* Pricing table */.entry-content #tm_builder_outer_content .tm_pb_pricing_heading h2 {font-family: Montserrat, sans-serif;}.entry-content #tm_builder_outer_content .tm_pb_tm_price,.entry-content #tm_builder_outer_content .tm_pb_pricing .tm_pb_dollar_sign {color: #343434;font-family: Montserrat, sans-serif;}.entry-content #tm_builder_outer_content .tm_pb_pricing .tm_pb_pricing_content {background-color: #f7f7f7;}.entry-content #tm_builder_outer_content .tm_pb_pricing li:not(.tm_pb_not_available) {color: #343434;}.entry-content #tm_builder_outer_content .tm_pb_pricing .tm_pb_pricing_table_button {background-color: #bdbdbd;border-color: #bdbdbd;}.entry-content #tm_builder_outer_content .tm_pb_pricing .tm_pb_pricing_table_button:hover {background-color: #343434;border-color: #343434;}.entry-content #tm_builder_outer_content .tm_pb_pricing .tm_pb_pricing_table_button:focus {box-shadow: 0 0 10px #343434;}.entry-content #tm_builder_outer_content .tm_pb_featured_table .tm_pb_pricing_table_button {background-color: #ff8400;border-color: #ff8400;}.entry-content #tm_builder_outer_content .tm_pb_featured_table .tm_pb_pricing_table_button:hover {background-color: rgb(232,109,0);border-color: rgb(232,109,0);}.entry-content #tm_builder_outer_content .tm_pb_featured_table .tm_pb_pricing_table_button:focus {box-shadow: 0 0 10px #ff8400;}/* Contact form */.entry-content #tm_builder_outer_content .tm_pb_contact_form_label {color: #343434;}.entry-content #tm_builder_outer_content .tm_pb_contact_form_container {background: #f7f7f7;}/* Bar counter */.entry-content #tm_builder_outer_content .tm_pb_counter_title {color: #343434;}/* Tabs */.entry-content #tm_builder_outer_content .tm_pb_tab {color: #343434;}.entry-content #tm_builder_outer_content .tm_pb_tabs_controls li {background: #f7f7f7;color: #343434;}/* Social Follow */.entry-content #tm_builder_outer_content .tm_pb_social_media_follow li a.icon:hover {color: #ff8400 !important;}/* Countdown timer */.entry-content #tm_builder_outer_content .tm_pb_countdown_timer_container{color: #343434;}.entry-content #tm_builder_outer_content .tm_pb_countdown_timer .section .value,.entry-content #tm_builder_outer_content .tm_pb_countdown_timer .countdown-sep {font-family: Montserrat, sans-serif;}.entry-content #tm_builder_outer_content .tm_pb_countdown_timer .countdown-sep,.entry-content #tm_builder_outer_content .tm_pb_countdown_timer .section .label{color: #bdbdbd;}.entry-content #tm_builder_outer_content .tm_pb_countdown_timer.invert .countdown-sep{color: rgba(255,255,255,0.5);}.entry-content #tm_builder_outer_content .tm_pb_countdown_timer h4{font-style: normal;font-weight: 300;font-size: 29px;line-height: 1.4137931;font-family: Roboto, sans-serif;letter-spacing: 0px;color: #343434;}/* Circle counter */.entry-content #tm_builder_outer_content .tm_pb_circle_counter .percent p,.entry-content #tm_builder_outer_content .tm_pb_slide_content .tm_pb_circle_counter .percent p:last-of-type {font-family: Montserrat, sans-serif;color: #343434;}/* Number counter */.entry-content #tm_builder_outer_content .tm_pb_number_counter .percent {font-family: Montserrat, sans-serif;}/*Post slider*/.entry-content #tm_builder_outer_content .tm_pb_post_slider .post-meta a:hover{color: #ff8400 !important;}/*Blog*/.more-link {font-family: Montserrat, sans-serif;}#tm_builder_outer_content .tm_link_content,#tm_builder_outer_content .tm_audio_content{background-color: #ff8400;}#tm_builder_outer_content .tm_quote_content{background-color: #343434;}/*Sidebar*//*#tm_builder_outer_content .widget a {*//*color: #ff8400;*//*}*//*#tm_builder_outer_content .widget a:hover {*//*color: #343434;*//*}*//*Restaurant Menu*/.mprm-related-item a .mprm-related-title{font-family: Montserrat, sans-serif;}.mprm-related-item a .mprm-related-title/*,.site-content .mprm-container a:hover*/{color: #343434;}.mprm-related-item a:hover .mprm-related-title,/*.site-content .mprm-container a,*/.site-content .mprm-main-wrapper.mp_menu_item .mprm-container .mprm-item-title a:hover,.site-content .mprm-shortcode-items .mprm-item-title a:hover,.widget.mprm_widget .mprm-container.mprm-widget-items .mprm-item-title a:hover {color: #ff8400;}/* Taxonomy pages */.site-content .mprm-main-wrapper.mp_menu_item .mprm-excerpt,.site-content .mprm-shortcode-items .mprm-excerpt,.widget.mprm_widget .mprm-container.mprm-widget-items .mprm-excerpt{color: #bdbdbd;}.site-content .mprm-main-wrapper.mp_menu_item .mprm-price,.site-content .mprm-shortcode-items .mprm-price,.widget.mprm_widget .mprm-container.mprm-widget-items .mprm-price{color: #ff8400;font-family: Montserrat, sans-serif;}.site-content .mprm-main-wrapper.mp_menu_item .mprm-tags .mprm-tag,.site-content .mprm-shortcode-items .mprm-tags .mprm-tag,.widget.mprm_widget .mprm-container.mprm-widget-items .mprm-tags .mprm-tag{font-family: Montserrat, sans-serif;color: #fff;background: #ff8400;}.site-content .mprm-main-wrapper.mp_menu_item .mprm-header{background-color: #343434;}/* breadcrumbs */.mprm-breadcrumbs li a {color: #ff8400 !important;}.mprm-breadcrumbs li a:hover {color: #343434 !important;}/* Shortcodes */.site-content .mprm-container.mprm-shortcode-categories .mprm-menu-category .mprm-effect-hover:before,.site-content .mprm-container.mprm-shortcode-categories .mprm-menu-category .mprm-effect-hover:after,.widget.mprm_widget .mprm-container.mprm-widget-categories .mprm-menu-category .mprm-effect-hover:before,.widget.mprm_widget .mprm-container.mprm-widget-categories .mprm-menu-category .mprm-effect-hover:after{background: rgba(255,132,0,0.2);}.site-content .mprm-container.mprm-shortcode-categories.mprm-view-grid .mprm-title,.widget.mprm_widget .mprm-container.mprm-widget-categories.mprm-view-grid .mprm-title{font-family: Montserrat, sans-serif;}.site-content .mprm-container.mprm-shortcode-categories.mprm-view-list .mprm-menu-category.mprm-columns .mprm-category-description,.widget.mprm_widget .mprm-container.mprm-widget-categories.mprm-view-list .mprm-menu-category.mprm-columns .mprm-category-description{color: #343434;}.site-content .mprm-container.mprm-shortcode-categories.mprm-view-list .mprm-menu-category .mprm-link:hover .mprm-title,.widget.mprm_widget .mprm-container.mprm-widget-categories.mprm-view-list .mprm-menu-category .mprm-link:hover {color: #ff8400;}.mprm_purchase_submit_wrapper .mprm-submit,#mprm_purchase_submit .mprm-submit,.cart_item.mprm_checkout a{font-family: Montserrat, sans-serif;}.mprm_purchase_submit_wrapper .mprm-submit.plain,#mprm_purchase_submit .mprm-submit.plain{color: #ff8400 !important;}.mprm_purchase_submit_wrapper .mprm-submit.plain:hover,#mprm_purchase_submit .mprm-submit.plain:hover{color: #343434 !important;}.mprm_purchase_submit_wrapper .button.mprm-submit.mprm-inherit,#mprm_purchase_submit .button.mprm-submit.mprm-inherit,.cart_item.mprm_checkout a{color: #fff;background-color: #ff8400;border-color: #ff8400;}.mprm_purchase_submit_wrapper .button.mprm-submit.mprm-inherit:hover,#mprm_purchase_submit .button.mprm-submit.mprm-inherit:hover,.cart_item.mprm_checkout a:hover{background-color: rgb(232,109,0);border-color: rgb(232,109,0);color: #fff;}.mprm_purchase_submit_wrapper .button.mprm-submit.mprm-inherit:focus,#mprm_purchase_submit .button.mprm-submit.mprm-inherit:focus{box-shadow: 0 0 10px #ff8400;}.mprm-cart-number-of-items,.cart_item.mprm-cart-meta.mprm_total,.cart_item.empty,.mprm_empty_cart,.mprm-container.mprm-widget-items.mprm-view-simple-list .type-mp_menu_item .mprm-flex-container-simple-view .mprm-flex-item .mprm-title{font-style: normal;font-weight: 400;font-size: 18px;line-height: 1.55555555;font-family: Montserrat, sans-serif;letter-spacing: 0px;color: #343434;}.widget.widget_mprm_cart_widget a.mprm-remove-from-cart,.mprm_cart_remove_item_btn{font-family: Montserrat, sans-serif;color: #ff8400;}.widget.widget_mprm_cart_widget a.mprm-remove-from-cart:hover,.mprm_cart_remove_item_btn:hover{color: #343434;}.widget.widget_mprm_cart_widget .mprm-cart-item-price,.widget.widget_mprm_cart_widget .mprm-cart-item-quantity,.mprm_cart_total{font-family: Montserrat, sans-serif;color: #343434;}/* Booked */body table.booked-calendar thead th,body table.booked-calendar thead th [class*="page-"],body table.booked-calendar th .monthName a{color: #343434 !important;}body table.booked-calendar thead th [class*="page-"]:hover,body table.booked-calendar th .monthName a:hover{color: #ff8400 !important;}body table.booked-calendar tr.days th {color: #343434 !important;}body table.booked-calendar th,body table.booked-calendar td {font-weight: 300;font-family: Roboto, sans-serif;}body table.booked-calendar td .date{color: #bdbdbd;}body table.booked-calendar td .date.tooltipster {color: #343434;}body table.booked-calendar td.today .date .number {color: #ff8400;}body table.booked-calendar tr.week td.active .date .number,body table.booked-calendar tr.week td:hover .date.tooltipster .number,body .booked-calendar-wrap.small table.booked-calendar tr.week td.active .date .number{background: #ff8400;color: #fff;}body table.booked-calendar tr.entryBlock {background-color: #ff8400;}body table.booked-calendar .booked-appt-list,body table.booked-calendar .booked-appt-list h2,body table.booked-calendar .booked-appt-list .timeslot .timeslot-time,body table.booked-calendar .booked-appt-list .timeslot .timeslot-time i.fa{color: #fff;}body table.booked-calendar .booked-appt-list .timeslot .spots-available{color: #fff;}body table.booked-calendar .booked-appt-list .timeslot .spots-available.empty{color: rgba(189,189,189,0.5);}body table.booked-calendar .booked-appt-list .timeslot .timeslot-people button {color: #ff8400;font-family: Montserrat, sans-serif;background-color: #fff !important;border-color: #fff !important;}body table.booked-calendar .booked-appt-list .timeslot .timeslot-people button:hover {background-color: #343434 !important;color: #fff !important;border-color: #343434 !important;}body table.booked-calendar .booked-appt-list .timeslot .timeslot-people button[disabled],body table.booked-calendar .booked-appt-list .timeslot .timeslot-people button[disabled]:hover {background-color: #ff8400 !important;border-color: #ff8400 !important;color: #fff !important;}body #booked-profile-page input.button-primary[type="submit"],body table.booked-calendar input.button-primary[type="submit"],body .booked-modal input.button-primary[type="submit"] {background-color: #ff8400 !important;border-color: #ff8400 !important;font-family: Montserrat, sans-serif;}body #booked-profile-page input.button-primary[type="submit"]:hover,body table.booked-calendar input.button-primary[type="submit"]:hover,body .booked-modal input.button-primary[type="submit"]:hover {background-color: #343434 !important;border-color: #343434 !important;}body .booked-calendar-wrap.small table.booked-calendar .booked-appt-list h2 {color: #343434;}body .booked-calendar-wrap.small table.booked-calendar .booked-appt-list .timeslot .timeslot-people button{border-color: #ff8400 !important;}body .booked-calendar-wrap.small table.booked-calendar .booked-appt-list .timeslot .timeslot-people button:hover{border-color: #343434 !important;}/* #Widgets (defaults) */.widget ul li:before{color: #ff8400;}.widget li a,#tm_builder_outer_content .widget li a{color: #343434;}.widget li a:hover,#tm_builder_outer_content .widget li a:hover{color: #ff8400;}.invert .widget li a{color: #fff;}.invert .widget li a:hover{color: #ff8400;}.invert .widget select {color: #343434;}/* #Widget Calendar */.widget_calendar th {color: rgb(139,139,139);}.widget_calendar tbody td {color: rgb(72,72,72);}.widget_calendar tbody td a:hover,#tm_builder_outer_content .widget_calendar tbody td a:hover{background: #ff8400;color: #fff;}#tm_builder_outer_content .widget_calendar tfoot td a{color: #ff8400;}#tm_builder_outer_content .widget_calendar tfoot td a:hover {color: #343434;}/* #Widget Tag Cloud */.tagcloud a,#tm_builder_outer_content .tagcloud a{font-family: Montserrat, sans-serif;border-color: #ff8400;color: #343434;background-color: #fff;}.tagcloud a:hover,#tm_builder_outer_content .tagcloud a:hover{border-color: #ff8400;background-color: #ff8400;color: #fff;}.invert .tagcloud a {color: #fff;}/* #Widget Recent Posts */.widget_recent_entries .post-date {color: #bdbdbd;}.invert .widget_recent_entries .post-date {color: rgb(230,230,230);}/* #Widget Recent Comments */.widget_recent_comments .recentcomments,.widget_recent_comments .recentcomments a{color: #343434;}.widget_recent_comments .comment-author-link {color: #ff8400;}.widget_recent_comments .recentcomments a:hover{color: #ff8400;}.invert .widget_recent_comments .recentcomments,.invert .widget_recent_comments .recentcomments a{color: #ff8400;}.invert .widget_recent_comments .comment-author-link {color: #fff;}.invert .widget_recent_comments .recentcomments a:hover{color: #fff;}.footer-area-wrap .invert .info-block {color: #fff;}.footer-area-wrap .invert a[href*="tel:"],.footer-area-wrap .invert a[href*="mailto:"] {color: #fff;}.footer-area-wrap .invert a[href*="tel:"]:hover,.footer-area-wrap .invert a[href*="mailto:"]:hover {color: #ff8400;}.footer-area-wrap .posted-by a:hover,.footer-area-wrap .post__date a,.footer-area-wrap .post__comments a:hover,.footer-area-wrap .post__comments a:hover i {color: #ff8400;}.footer-area-wrap .social-list a::before {color: #fff;}.footer-area-wrap .widget_calendar tbody td {color: #fff;}.footer-area-wrap .widget_calendar th {color: #ff8400;}.after-content-full-width-area .subscribe-block a {background-color: #fff;color: #ff8400;border-color: #fff;}.after-content-full-width-area .subscribe-block a:hover{background-color: #3e3e3e;border-color: #3e3e3e;color: #fff;}.custom-posts .post-title a,#tm_builder_outer_content .custom-posts .post-title a{color: #ff8400;}.custom-posts .post-title a:hover,#tm_builder_outer_content .custom-posts .post-title a:hover{color: #343434;}.invert .custom-posts .post-title a:hover{color: #fff;}.custom-posts .post__date a,#tm_builder_outer_content .custom-posts .post__date a{color: #bdbdbd;}.custom-posts .post__date a:hover,#tm_builder_outer_content .custom-posts .post__date a:hover{color: #ff8400;}#tm_builder_outer_content .custom-posts a {color: #ff8400;}#tm_builder_outer_content .custom-posts a:hover {color: #343434;}.instagram__cover {color: #fff;}.subscribe-block__input[type="email"] {color: #fff;}.subscribe-block__input[type="email"]::-webkit-input-placeholder { color: #fff; }.subscribe-block__input[type="email"]::-moz-placeholder { color: #fff; }.subscribe-block__input[type="email"]:-moz-placeholder { color: #fff; }.subscribe-block__input[type="email"]:-ms-input-placeholder { color: #fff; }.widget-subscribe .subscribe-block .widget-title{font-style: normal;font-weight: 300;font-size: 29px;line-height: 1.4137931;font-family: Roboto, sans-serif;}.widget-subscribe .follow-block .widget-title {font-style: normal;font-weight: 300;font-size: 22px;line-height: 1.458333;font-family: Roboto, sans-serif;}.after-content-full-width-area .widget-subscribe .subscribe-follow__wrap {background-color: #ff8400;}.home .subscribe-block__error {color: #fff;}</style>		<style type="text/css" id="wp-custom-css">
+			@media only screen and (max-width: 600px) {
+  .showcase-panel h1 {
+    font-size: 50px;
+  }
+	.showcase-panel h2 {
+    font-size: 20px;
+  }
+}		</style>
+		</head>
+
+<body class="home page-template-default page page-id-235 front-page header-layout-boxed content-layout-boxed footer-layout-boxed blog-default position-fullwidth sidebar-1-3 elementor-default elementor-kit-5 elementor-page elementor-page-235">
+<div class="page-preloader-cover">
+			<div class="spinner">
+				<div class="dot1"></div>
+  				<div class="dot2"></div>
+			</div>
+		</div><div id="page" class="site">
+	<a class="skip-link screen-reader-text" href="#content">Skip to content</a>
+	<header id="masthead" class="site-header minimal showcase-active container" role="banner">
+		<!--<a href="https://www.templatemonster.com/wordpress-themes/80269.html">
+		<div class="custom-header">
+			<img src="">
+		</div>
+	</a>-->
+						<div class="header-wrapper">
+			<div class="header-container invert">
+				<div class="header-container_wrap container">
+					
+<div class="site-branding">
+	<h1 class="site-logo"><img  alt="Ресторанно-Готельний комплекс Avalon"   data-src="https://avalon-restoran.com/wp-content/uploads/2020/09/Logo_White-1.png" class="site-link__img lazyload" src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw=="><noscript><img src="https://avalon-restoran.com/wp-content/uploads/2020/09/Logo_White-1.png" alt="Ресторанно-Готельний комплекс Avalon" class="site-link__img" ></noscript></h1>	</div>
+	<nav id="site-navigation" class="main-navigation" role="navigation">
+		<button class="menu-toggle" aria-controls="main-menu" aria-expanded="false">
+			<span class="menu-toggle-box">
+                <span class="menu-toggle-inner"></span>
+            </span>
+		</button>
+		<ul id="main-menu" class="menu"><li id="menu-item-27" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-27"><a href="https://avalon-restoran.com/about/">Про нас</a></li>
+<li id="menu-item-29" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-has-children menu-item-29"><a href="https://avalon-restoran.com/restoran/">Ресторан</a>
+<ul class="sub-menu">
+	<li id="menu-item-32" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-32"><a href="https://avalon-restoran.com/restoran/menu/">Меню</a></li>
+	<li id="menu-item-33" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-33"><a href="https://avalon-restoran.com/restoran/zaly/">Зали</a></li>
+</ul>
+</li>
+<li id="menu-item-28" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-has-children menu-item-28"><a href="https://avalon-restoran.com/hotel/">Готель</a>
+<ul class="sub-menu">
+	<li id="menu-item-31" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-31"><a href="https://avalon-restoran.com/hotel/lux/">Люкс</a></li>
+	<li id="menu-item-30" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-30"><a href="https://avalon-restoran.com/hotel/standart/">Стандарт</a></li>
+</ul>
+</li>
+<li id="menu-item-26" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-26"><a href="https://avalon-restoran.com/kontakty/">Контакти</a></li>
+</ul>	</nav><!-- #site-navigation -->
+					</div>
+			</div><!-- .header-container -->
+		
+<div class="showcase-panel">
+
+	<h1 class="showcase-panel__title">Ресторанно-готельний комплекс</h1>	<h2 class="showcase-panel__subtitle">на березі річки Стугна</h2>	<p class="showcase-panel__description">місце для справжнього відпочинку</p>	<a class="btn btn-primary showcase-panel__btn" href="https://avalon-restoran.com/kontakty/">Чекаємо на Вас</a>
+</div><!-- .showcase-panel -->
+		</div>
+	</header><!-- #masthead -->
+
+	<div id="content" class="site-content container">
+
+	
+	
+	<div class="site-content_wrap container">
+
+		<div class="row">
+
+			<div id="primary" class="col-xs-12 col-md-12">
+
+				<main id="main" class="site-main" role="main">
+
+					<article id="post-235" class="post-235 page type-page status-publish hentry no-thumb">
+
+	
+	<header class="entry-header">
+		<h1 class="entry-title screen-reader-text">Ресторанно-готельний комплекс</h1>	</header><!-- .entry-header -->
+
+	<div class="entry-content">
+				<div data-elementor-type="wp-page" data-elementor-id="235" class="elementor elementor-235" data-elementor-settings="[]">
+						<div class="elementor-inner">
+							<div class="elementor-section-wrap">
+							<section class="elementor-section elementor-top-section elementor-element elementor-element-cbb0efd elementor-section-boxed elementor-section-height-default elementor-section-height-default" data-id="cbb0efd" data-element_type="section">
+						<div class="elementor-container elementor-column-gap-default">
+							<div class="elementor-row">
+					<div class="elementor-column elementor-col-100 elementor-top-column elementor-element elementor-element-05ce909" data-id="05ce909" data-element_type="column">
+			<div class="elementor-column-wrap elementor-element-populated">
+							<div class="elementor-widget-wrap">
+						<div class="elementor-element elementor-element-1917b8a elementor-widget elementor-widget-spacer" data-id="1917b8a" data-element_type="widget" data-widget_type="spacer.default">
+				<div class="elementor-widget-container">
+					<div class="elementor-spacer">
+			<div class="elementor-spacer-inner"></div>
+		</div>
+				</div>
+				</div>
+				<div class="elementor-element elementor-element-c2b51dd elementor-widget elementor-widget-heading" data-id="c2b51dd" data-element_type="widget" data-widget_type="heading.default">
+				<div class="elementor-widget-container">
+			<h2 class="elementor-heading-title elementor-size-default">Ми раді Вас вітати</h2>		</div>
+				</div>
+				<div class="elementor-element elementor-element-f7f9404 elementor-widget elementor-widget-text-editor" data-id="f7f9404" data-element_type="widget" data-widget_type="text-editor.default">
+				<div class="elementor-widget-container">
+					<div class="elementor-text-editor elementor-clearfix"><p>Епоха лорда Байрона, мисливські забіги в Йоркширському графстві XVIII століття &#8211; а насправді, просто затишний, але такий колоритний комплекс AvAloN.</p><p>Пориньте в розкішну атмосферу. Комплекс відпочинку AvAloN запрошує Вас відзначити найвизначнішу подію, або просто відпочити в затишній обстановці. У нас є все необхідне для якісного відпочинку.</p><p>Організація банкетів, жива музика, караоке, рибалка, дитячі розваги, wi-fi, це далеко не весь перелік переваг нашого комплексу. Переконайтеся в цьому самі!</p><p>Комплекс розташований на березі річки Стугна, є власний пірс, на якому Ви зможете ловити рибу, або просто відпочити з комфортом.</p></div>
+				</div>
+				</div>
+				<div class="elementor-element elementor-element-5968823 elementor-widget elementor-widget-divider" data-id="5968823" data-element_type="widget" data-widget_type="divider.default">
+				<div class="elementor-widget-container">
+					<div class="elementor-divider">
+			<span class="elementor-divider-separator">
+						</span>
+		</div>
+				</div>
+				</div>
+						</div>
+					</div>
+		</div>
+								</div>
+					</div>
+		</section>
+				<section class="elementor-section elementor-top-section elementor-element elementor-element-f8c7df3 elementor-section-boxed elementor-section-height-default elementor-section-height-default" data-id="f8c7df3" data-element_type="section">
+						<div class="elementor-container elementor-column-gap-default">
+							<div class="elementor-row">
+					<div class="elementor-column elementor-col-50 elementor-top-column elementor-element elementor-element-18cba72" data-id="18cba72" data-element_type="column">
+			<div class="elementor-column-wrap elementor-element-populated">
+							<div class="elementor-widget-wrap">
+						<div class="elementor-element elementor-element-662465d elementor-widget elementor-widget-heading" data-id="662465d" data-element_type="widget" data-widget_type="heading.default">
+				<div class="elementor-widget-container">
+			<h3 class="elementor-heading-title elementor-size-default"><a href="http://avalon-restoran.com/restoran/">Ресторан</a></h3>		</div>
+				</div>
+				<div class="elementor-element elementor-element-af44d8b elementor-widget elementor-widget-text-editor" data-id="af44d8b" data-element_type="widget" data-widget_type="text-editor.default">
+				<div class="elementor-widget-container">
+					<div class="elementor-text-editor elementor-clearfix"><p>Наш ресторан пропонує Вам вишукану європейську та українську кухні. <span style="color: var( --e-global-color-text ); font-family: var( --e-global-typography-text-font-family ); font-weight: var( --e-global-typography-text-font-weight ); letter-spacing: 0px;">До Ваших послуг два розкішних стильних зали, в яких Ви зможете відзначити будь-яку визначну подію, або просто відпочити в колі друзів.</span></p></div>
+				</div>
+				</div>
+						</div>
+					</div>
+		</div>
+				<div class="elementor-column elementor-col-50 elementor-top-column elementor-element elementor-element-97d872e" data-id="97d872e" data-element_type="column">
+			<div class="elementor-column-wrap elementor-element-populated">
+							<div class="elementor-widget-wrap">
+						<div class="elementor-element elementor-element-5d9d480 elementor-widget elementor-widget-image" data-id="5d9d480" data-element_type="widget" data-widget_type="image.default">
+				<div class="elementor-widget-container">
+					<div class="elementor-image">
+											<a href="http://avalon-restoran.com/restoran/">
+							<img width="390" height="311"   alt="Ресторан Avalon Авалон Лицарський зал" loading="lazy" data-src="https://avalon-restoran.com/wp-content/uploads/2020/09/bigZal_1-390x311.jpg" class="attachment-miaittalonni-thumb-390-311 size-miaittalonni-thumb-390-311 lazyload" src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==" /><noscript><img width="390" height="311" src="https://avalon-restoran.com/wp-content/uploads/2020/09/bigZal_1-390x311.jpg" class="attachment-miaittalonni-thumb-390-311 size-miaittalonni-thumb-390-311" alt="Ресторан Avalon Авалон Лицарський зал" loading="lazy" /></noscript>								</a>
+											</div>
+				</div>
+				</div>
+						</div>
+					</div>
+		</div>
+								</div>
+					</div>
+		</section>
+				<section class="elementor-section elementor-top-section elementor-element elementor-element-d55df89 elementor-section-boxed elementor-section-height-default elementor-section-height-default" data-id="d55df89" data-element_type="section">
+						<div class="elementor-container elementor-column-gap-default">
+							<div class="elementor-row">
+					<div class="elementor-column elementor-col-100 elementor-top-column elementor-element elementor-element-dfd1e93" data-id="dfd1e93" data-element_type="column">
+			<div class="elementor-column-wrap elementor-element-populated">
+							<div class="elementor-widget-wrap">
+						<div class="elementor-element elementor-element-9b0642d elementor-widget elementor-widget-divider" data-id="9b0642d" data-element_type="widget" data-widget_type="divider.default">
+				<div class="elementor-widget-container">
+					<div class="elementor-divider">
+			<span class="elementor-divider-separator">
+						</span>
+		</div>
+				</div>
+				</div>
+						</div>
+					</div>
+		</div>
+								</div>
+					</div>
+		</section>
+				<section class="elementor-section elementor-top-section elementor-element elementor-element-e015584 elementor-reverse-tablet elementor-reverse-mobile elementor-section-boxed elementor-section-height-default elementor-section-height-default" data-id="e015584" data-element_type="section">
+						<div class="elementor-container elementor-column-gap-default">
+							<div class="elementor-row">
+					<div class="elementor-column elementor-col-50 elementor-top-column elementor-element elementor-element-472567d" data-id="472567d" data-element_type="column">
+			<div class="elementor-column-wrap elementor-element-populated">
+							<div class="elementor-widget-wrap">
+						<div class="elementor-element elementor-element-2035c35 elementor-widget elementor-widget-image" data-id="2035c35" data-element_type="widget" data-widget_type="image.default">
+				<div class="elementor-widget-container">
+					<div class="elementor-image">
+											<a href="http://avalon-restoran.com/hotel/">
+							<img width="390" height="311"   alt="Готель Avalon Авалон Люкс" loading="lazy" data-src="https://avalon-restoran.com/wp-content/uploads/2020/09/lux-390x311.jpg" class="attachment-miaittalonni-thumb-390-311 size-miaittalonni-thumb-390-311 lazyload" src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==" /><noscript><img width="390" height="311" src="https://avalon-restoran.com/wp-content/uploads/2020/09/lux-390x311.jpg" class="attachment-miaittalonni-thumb-390-311 size-miaittalonni-thumb-390-311" alt="Готель Avalon Авалон Люкс" loading="lazy" /></noscript>								</a>
+											</div>
+				</div>
+				</div>
+						</div>
+					</div>
+		</div>
+				<div class="elementor-column elementor-col-50 elementor-top-column elementor-element elementor-element-6116f78" data-id="6116f78" data-element_type="column">
+			<div class="elementor-column-wrap elementor-element-populated">
+							<div class="elementor-widget-wrap">
+						<div class="elementor-element elementor-element-e9d3ff5 elementor-widget elementor-widget-heading" data-id="e9d3ff5" data-element_type="widget" data-widget_type="heading.default">
+				<div class="elementor-widget-container">
+			<h3 class="elementor-heading-title elementor-size-default"><a href="http://avalon-restoran.com/hotel/">Готель</a></h3>		</div>
+				</div>
+				<div class="elementor-element elementor-element-b52d8d8 elementor-widget elementor-widget-text-editor" data-id="b52d8d8" data-element_type="widget" data-widget_type="text-editor.default">
+				<div class="elementor-widget-container">
+					<div class="elementor-text-editor elementor-clearfix"><p>Наші номери затишні та комфортні. У кожному номері для вашої зручності бездротовий інтернет, телевізор, обслуговування.</p><p><span style="color: #ff0000;">Молодятам номер люкс у подарунок!!! (при умові проведення весілля в AvAloN)</span></p></div>
+				</div>
+				</div>
+						</div>
+					</div>
+		</div>
+								</div>
+					</div>
+		</section>
+				<section class="elementor-section elementor-top-section elementor-element elementor-element-6c2b887 elementor-section-boxed elementor-section-height-default elementor-section-height-default" data-id="6c2b887" data-element_type="section">
+						<div class="elementor-container elementor-column-gap-default">
+							<div class="elementor-row">
+					<div class="elementor-column elementor-col-100 elementor-top-column elementor-element elementor-element-f8b5852" data-id="f8b5852" data-element_type="column">
+			<div class="elementor-column-wrap elementor-element-populated">
+							<div class="elementor-widget-wrap">
+						<div class="elementor-element elementor-element-e0ed22b elementor-widget elementor-widget-divider" data-id="e0ed22b" data-element_type="widget" data-widget_type="divider.default">
+				<div class="elementor-widget-container">
+					<div class="elementor-divider">
+			<span class="elementor-divider-separator">
+						</span>
+		</div>
+				</div>
+				</div>
+						</div>
+					</div>
+		</div>
+								</div>
+					</div>
+		</section>
+				<section class="elementor-section elementor-top-section elementor-element elementor-element-d5ea7f3 elementor-section-boxed elementor-section-height-default elementor-section-height-default" data-id="d5ea7f3" data-element_type="section">
+						<div class="elementor-container elementor-column-gap-default">
+							<div class="elementor-row">
+					<div class="elementor-column elementor-col-50 elementor-top-column elementor-element elementor-element-e63f325" data-id="e63f325" data-element_type="column">
+			<div class="elementor-column-wrap elementor-element-populated">
+							<div class="elementor-widget-wrap">
+						<div class="elementor-element elementor-element-d84ae8b elementor-widget elementor-widget-heading" data-id="d84ae8b" data-element_type="widget" data-widget_type="heading.default">
+				<div class="elementor-widget-container">
+			<h3 class="elementor-heading-title elementor-size-default">Проведення банкетів</h3>		</div>
+				</div>
+				<div class="elementor-element elementor-element-410fa55 elementor-widget elementor-widget-text-editor" data-id="410fa55" data-element_type="widget" data-widget_type="text-editor.default">
+				<div class="elementor-widget-container">
+					<div class="elementor-text-editor elementor-clearfix"><p>У нас Ви завжди можете відзначити будь-яку визначну подію у Вашому житті &#8211; весілля, ювілей. До вашого свята буде прикрашений зал, а ведучі та музиканти зроблять Ваше свято незабутнім.</p><p>Вартість становить <span style="color: #ff0000;">від 600 грн за людину</span> і залежить від обраного Вами меню.</p></div>
+				</div>
+				</div>
+						</div>
+					</div>
+		</div>
+				<div class="elementor-column elementor-col-50 elementor-top-column elementor-element elementor-element-2a8b8e3" data-id="2a8b8e3" data-element_type="column">
+			<div class="elementor-column-wrap elementor-element-populated">
+							<div class="elementor-widget-wrap">
+						<div class="elementor-element elementor-element-acbac95 elementor-widget elementor-widget-image" data-id="acbac95" data-element_type="widget" data-widget_type="image.default">
+				<div class="elementor-widget-container">
+					<div class="elementor-image">
+										<img width="390" height="311"   alt="Ресторан Avalon Авалон Лицарський зал" loading="lazy" data-src="https://avalon-restoran.com/wp-content/uploads/2020/09/bigZal_2-390x311.jpg" class="attachment-miaittalonni-thumb-390-311 size-miaittalonni-thumb-390-311 lazyload" src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==" /><noscript><img width="390" height="311" src="https://avalon-restoran.com/wp-content/uploads/2020/09/bigZal_2-390x311.jpg" class="attachment-miaittalonni-thumb-390-311 size-miaittalonni-thumb-390-311" alt="Ресторан Avalon Авалон Лицарський зал" loading="lazy" /></noscript>											</div>
+				</div>
+				</div>
+						</div>
+					</div>
+		</div>
+								</div>
+					</div>
+		</section>
+						</div>
+						</div>
+					</div>
+					</div><!-- .entry-content -->
+
+	<footer class="entry-footer">
+			</footer><!-- .entry-footer -->
+
+</article><!-- #post-## -->
+
+				</main><!-- #main -->
+
+			</div><!-- #primary -->
+
+			
+		</div><!-- .row -->
+
+	</div><!-- .container -->
+
+	
+
+	</div><!-- #content -->
+
+	<footer id="colophon" class="site-footer default container" role="contentinfo">
+		<!--<a href="https://www.templatemonster.com/wordpress-themes/80269.html">
+		<div class="footer-banner">
+		<img src="">
+		</div>
+	</a>-->
+		
+<div class="footer-area-wrap">
+	<div class="footer-area-container invert container">
+		<section id="footer-area" class="footer-area widget-area row footer-area--4-cols"><aside id="media_image-4" class="col-xs-12 col-sm-6 col-md-3 footer-area--cols-4 widget widget_media_image"><img width="151" height="151"   alt="Avalon Авалон Ресторан Готель" loading="lazy" style="max-width: 100%; height: auto;" data-src="https://avalon-restoran.com/wp-content/uploads/2020/09/logo_150.png" class="image wp-image-82  attachment-full size-full lazyload" src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==" /><noscript><img width="151" height="151" src="https://avalon-restoran.com/wp-content/uploads/2020/09/logo_150.png" class="image wp-image-82  attachment-full size-full" alt="Avalon Авалон Ресторан Готель" loading="lazy" style="max-width: 100%; height: auto;" /></noscript></aside><aside id="nav_menu-5" class="col-xs-12 col-sm-6 col-md-3 footer-area--cols-4 widget widget_nav_menu"><h2 class="widget-title">Ресторан</h2><div class="menu-restaurant-container"><ul id="menu-restaurant" class="menu"><li id="menu-item-58" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-58"><a href="https://avalon-restoran.com/restoran/menu/">Меню</a></li>
+<li id="menu-item-59" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-59"><a href="https://avalon-restoran.com/restoran/zaly/">Зали</a></li>
+</ul></div></aside><aside id="nav_menu-6" class="col-xs-12 col-sm-6 col-md-3 footer-area--cols-4 widget widget_nav_menu"><h2 class="widget-title">Готель</h2><div class="menu-hotel-container"><ul id="menu-hotel" class="menu"><li id="menu-item-36" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-36"><a href="https://avalon-restoran.com/hotel/lux/">Люкс</a></li>
+<li id="menu-item-35" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-35"><a href="https://avalon-restoran.com/hotel/standart/">Стандарт</a></li>
+</ul></div></aside><aside id="text-2" class="col-xs-12 col-sm-6 col-md-3 footer-area--cols-4 widget widget_text"><h2 class="widget-title">Контакти</h2>			<div class="textwidget"><p>Обухівський р-н, м. Васильків, вул. Нахімова, 1а<br />
+<a href="tel:+380678478479">+38 (067) 847 84 79</a><br />
+<a href="tel:+380934126765">+38 (093) 412 67 65</a><br />
+<a href="mailto:avalon.com@ukr.net">avalon.com@ukr.net</a></p>
+</div>
+		</aside></section>	</div>
+</div>
+<div class="footer-container invert">
+	<div class="site-info container">
+		<div class="site-info__flex">
+			<div class="footer-copyright">© 2020 Avalon. All Rights Reserved.</div><div class="social-list social-list--footer social-list--icon"><ul id="social-list-1" class="social-list__items inline-list"><li id="menu-item-63" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-63"><a href="https://www.facebook.com/avalon.avalon.796/"><span class="screen-reader-text">Facebook</span></a></li>
+<li id="menu-item-64" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-64"><a href="https://www.instagram.com/_restoran_avalon_/"><span class="screen-reader-text">instagram</span></a></li>
+</ul></div>		</div>
+	</div><!-- .site-info -->
+</div><!-- .container -->
+
+	</footer><!-- #colophon -->
+</div><!-- #page -->
+
+	<!-- Yandex.Metrika counter --> 
+	<script type="text/javascript" >
+	    (function(m,e,t,r,i,k,a){m[i]=m[i]||function(){(m[i].a=m[i].a||[]).push(arguments)}; m[i].l=1*new Date();k=e.createElement(t),a=e.getElementsByTagName(t)[0],k.async=1,k.src=r,a.parentNode.insertBefore(k,a)}) (window, document, "script", "https://mc.yandex.ru/metrika/tag.js", "ym"); ym(67469926, "init", { clickmap:true, trackLinks:true, accurateTrackBounce:true, trackHash:true });
+	</script>
+	<noscript>
+	    <div><img src="https://mc.yandex.ru/watch/67469926" style="position:absolute; left:-9999px;" alt="" /></div>
+	</noscript>
+	
+	<!-- Global site tag (gtag.js) - Google Analytics -->
+	<script async src="https://www.googletagmanager.com/gtag/js?id=G-PMZ16KBE96"></script>
+	<script>
+	  window.dataLayer = window.dataLayer || [];
+	  function gtag(){dataLayer.push(arguments);}
+	  gtag('js', new Date());
+	
+	  gtag('config', 'G-PMZ16KBE96');
+	</script><script type='text/javascript' id='cherry-js-core-js-extra'>
+/* <![CDATA[ */
+var wp_load_style = ["wp-block-library.css","miaittalonni-theme-style.css","cherry-google-fonts.css","elementor-icons.css","elementor-animations.css","elementor-frontend.css","elementor-post-5.css","elementor-global.css","elementor-post-235.css","google-fonts-1.css"];
+var wp_load_script = ["cherry-js-core.js","smush-lazy-load.js","miaittalonni-theme-script.js","cherry-post-formats.js"];
+var cherry_ajax = "dde852a5da";
+var ui_init_object = {"auto_init":"false","targets":[]};
+/* ]]> */
+</script>
+<script type='text/javascript' src='https://avalon-restoran.com/wp-content/themes/miaittalonni/cherry-framework/modules/cherry-js-core/assets/js/min/cherry-js-core.min.js?ver=1.1.2' id='cherry-js-core-js'></script>
+<script type='text/javascript' id='cherry-js-core-js-after'>
+function CherryCSSCollector(){"use strict";var t,e=window.CherryCollectedCSS;void 0!==e&&(t=document.createElement("style"),t.setAttribute("title",e.title),t.setAttribute("type",e.type),t.textContent=e.css,document.head.appendChild(t))}CherryCSSCollector();
+</script>
+<script type='text/javascript' src='https://avalon-restoran.com/wp-content/plugins/wp-smushit/app/assets/js/smush-lazy-load.min.js?ver=3.7.0' id='smush-lazy-load-js'></script>
+<script type='text/javascript' src='https://avalon-restoran.com/wp-includes/js/hoverIntent.min.js?ver=1.8.1' id='hoverIntent-js'></script>
+<script type='text/javascript' src='https://avalon-restoran.com/wp-content/themes/miaittalonni/assets/js/super-guacamole.min.js?ver=1.0.0' id='super-guacamole-js'></script>
+<script type='text/javascript' src='https://avalon-restoran.com/wp-content/themes/miaittalonni/assets/js/swiper.jquery.min.js?ver=3.3.0' id='jquery-swiper-js'></script>
+<script type='text/javascript' src='https://avalon-restoran.com/wp-content/themes/miaittalonni/assets/js/jquery.ui.totop.min.js?ver=1.2.0' id='jquery-totop-js'></script>
+<script type='text/javascript' id='miaittalonni-theme-script-js-extra'>
+/* <![CDATA[ */
+var miaittalonni = {"ajaxurl":"https:\/\/avalon-restoran.com\/wp-admin\/admin-ajax.php","labels":{"totop_button":"","hidden_menu_items_title":"More"}};
+/* ]]> */
+</script>
+<script type='text/javascript' src='https://avalon-restoran.com/wp-content/themes/miaittalonni/assets/js/theme-script.js?ver=1.0.0' id='miaittalonni-theme-script-js'></script>
+<script type='text/javascript' src='https://avalon-restoran.com/wp-content/themes/miaittalonni/cherry-framework/modules/cherry-post-formats-api/assets/js/min/cherry-post-formats.min.js?ver=1.1.0' id='cherry-post-formats-js'></script>
+<script type='text/javascript' src='https://avalon-restoran.com/wp-includes/js/wp-embed.min.js?ver=5.5.1' id='wp-embed-js'></script>
+<script type='text/javascript' src='https://avalon-restoran.com/wp-content/plugins/elementor/assets/js/frontend-modules.min.js?ver=3.0.9' id='elementor-frontend-modules-js'></script>
+<script type='text/javascript' src='https://avalon-restoran.com/wp-includes/js/jquery/ui/position.min.js?ver=1.11.4' id='jquery-ui-position-js'></script>
+<script type='text/javascript' src='https://avalon-restoran.com/wp-content/plugins/elementor/assets/lib/dialog/dialog.min.js?ver=4.8.1' id='elementor-dialog-js'></script>
+<script type='text/javascript' src='https://avalon-restoran.com/wp-content/plugins/elementor/assets/lib/waypoints/waypoints.min.js?ver=4.0.2' id='elementor-waypoints-js'></script>
+<script type='text/javascript' src='https://avalon-restoran.com/wp-content/plugins/elementor/assets/lib/swiper/swiper.min.js?ver=5.3.6' id='swiper-js'></script>
+<script type='text/javascript' src='https://avalon-restoran.com/wp-content/plugins/elementor/assets/lib/share-link/share-link.min.js?ver=3.0.9' id='share-link-js'></script>
+<script type='text/javascript' id='elementor-frontend-js-before'>
+var elementorFrontendConfig = {"environmentMode":{"edit":false,"wpPreview":false},"i18n":{"shareOnFacebook":"Share on Facebook","shareOnTwitter":"Share on Twitter","pinIt":"Pin it","download":"Download","downloadImage":"Download image","fullscreen":"Fullscreen","zoom":"Zoom","share":"Share","playVideo":"Play Video","previous":"Previous","next":"Next","close":"Close"},"is_rtl":false,"breakpoints":{"xs":0,"sm":480,"md":768,"lg":1025,"xl":1440,"xxl":1600},"version":"3.0.9","is_static":false,"legacyMode":{"elementWrappers":true},"urls":{"assets":"https:\/\/avalon-restoran.com\/wp-content\/plugins\/elementor\/assets\/"},"settings":{"page":[],"editorPreferences":[]},"kit":{"global_image_lightbox":"yes","lightbox_enable_counter":"yes","lightbox_enable_fullscreen":"yes","lightbox_enable_zoom":"yes","lightbox_enable_share":"yes","lightbox_title_src":"title","lightbox_description_src":"description"},"post":{"id":235,"title":"%D0%A0%D0%B5%D1%81%D1%82%D0%BE%D1%80%D0%B0%D0%BD%D0%BD%D0%BE-%D0%B3%D0%BE%D1%82%D0%B5%D0%BB%D1%8C%D0%BD%D0%B8%D0%B9%20%D0%BA%D0%BE%D0%BC%D0%BF%D0%BB%D0%B5%D0%BA%D1%81%20%E2%80%A2%20%D0%A0%D0%B5%D1%81%D1%82%D0%BE%D1%80%D0%B0%D0%BD%D0%BD%D0%BE-%D0%93%D0%BE%D1%82%D0%B5%D0%BB%D1%8C%D0%BD%D0%B8%D0%B9%20%D0%BA%D0%BE%D0%BC%D0%BF%D0%BB%D0%B5%D0%BA%D1%81%20Avalon","excerpt":"","featuredImage":false}};
+</script>
+<script type='text/javascript' src='https://avalon-restoran.com/wp-content/plugins/elementor/assets/js/frontend.min.js?ver=3.0.9' id='elementor-frontend-js'></script>
+<!-- {%FOOTER_LINK} -->
+</body>
+</html>
+
+<!--
+Performance optimized by W3 Total Cache. Learn more: https://www.boldgrid.com/w3-total-cache/
+
+Page Caching using disk: enhanced 
+
+Served from: avalon-restoran.com @ 2020-09-25 10:00:51 by W3 Total Cache
+-->

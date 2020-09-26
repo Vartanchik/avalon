@@ -2,7 +2,7 @@
 # This file is distributed under the same license as the WordPress - 5.5.x - Development - Administration package.
 msgid ""
 msgstr ""
-"PO-Revision-Date: 2020-09-02 06:46:04+0000\n"
+"PO-Revision-Date: 2020-09-19 08:21:14+0000\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
@@ -234,7 +234,7 @@ msgstr "На мобільних пристроях відкладене зава
 
 #: wp-admin/about.php:102
 msgid "In WordPress 5.5, images wait to load until they’re just about to scroll into view. The technical term is ‘lazy loading’."
-msgstr "У WordPress 5.5, зображення чекатимуть завантаження до тих пір, поки не потраплять в область перегляду. Це прийнято називати 'відкладеним завантаженням'."
+msgstr "У WordPress 5.5 зображення чекатимуть завантаження до тих пір, поки не потраплять в область перегляду. Це прийнято називати 'відкладеним завантаженням' (іноді також використовують термін «ліниве завантаження ')."
 
 #: wp-admin/about.php:101
 msgid "Images give your story a lot of impact, but they can sometimes make your site seem slow."
@@ -268,11 +268,11 @@ msgstr "Оновлення несумісне"
 
 #: wp-admin/update-core.php:547
 msgid "This update doesn&#8217;t work with your version of WordPress."
-msgstr "Цей плагін не буде працювати з вашою версією WordPress."
+msgstr "Це оновлення не буде працювати з вашою версією WordPress."
 
 #: wp-admin/update-core.php:513
 msgid "This update doesn&#8217;t work with your versions of WordPress and PHP."
-msgstr "Цей плагін не буде працювати з вашими поточними версіями WordPress і PHP."
+msgstr "Це оновлення не працюватиме з вашими версіями WordPress і PHP."
 
 #: wp-admin/options-discussion.php:207 wp-admin/options-discussion.php:208
 msgid "Disallowed Comment Keys"
@@ -280,7 +280,7 @@ msgstr "Заборонені ключові слова коментарів"
 
 #: wp-admin/includes/class-wp-site-health.php:2150
 msgid "Plugin and theme auto-updates"
-msgstr "Плагін і тема автоматично оновлюються"
+msgstr "Автоматичне оновлення плагінів і тем"
 
 #: wp-admin/includes/class-wp-site-health.php:2427
 msgid "There appear to be no issues with plugin and theme auto-updates."
@@ -322,7 +322,7 @@ msgctxt "theme"
 msgid "Activate &#8220;%s&#8221;"
 msgstr "Активувати &#8220;%s&#8221;"
 
-#: wp-admin/includes/ajax-actions.php:5326
+#: wp-admin/includes/ajax-actions.php:5327
 msgid "Sorry, you are not allowed to modify plugins."
 msgstr "На жаль, вам не дозволено редагувати плагіни."
 
@@ -546,7 +546,7 @@ msgctxt "theme"
 msgid "Cannot Activate"
 msgstr "Неможливо активувати"
 
-#: wp-admin/comment.php:45
+#: wp-admin/comment.php:46
 msgid "You can&#8217;t edit this comment because the associated post is in the Trash. Please restore the post first, then try again."
 msgstr "Ви не можете відредагувати цей коментар, оскільки пов'язаний з ним запис видалено в кошик. Ви можете відновити запис і спробувати знову."
 
@@ -576,20 +576,20 @@ msgctxt "plugin"
 msgid "<strong>Error:</strong> Current versions of WordPress (%1$s) and PHP (%2$s) do not meet minimum requirements for %3$s. The plugin requires WordPress %4$s and PHP %5$s."
 msgstr "<strong>Помилка:</strong> Поточні версії WordPress (%1$s) і PHP (%2$s) не відповідають мінімальним вимогам для %3$s. Цей плагін вимагає версію WordPress %4$s і версію PHP %5$s."
 
-#: wp-admin/includes/ajax-actions.php:5348
+#: wp-admin/includes/ajax-actions.php:5349
 msgid "Invalid data. The item does not exist."
 msgstr "Невірні дані. Елемент відсутній."
 
-#: wp-admin/includes/ajax-actions.php:5319
-#: wp-admin/includes/ajax-actions.php:5344
+#: wp-admin/includes/ajax-actions.php:5320
+#: wp-admin/includes/ajax-actions.php:5345
 msgid "Invalid data. Unknown type."
 msgstr "Невірні дані. Невідомий тип."
 
-#: wp-admin/includes/ajax-actions.php:5314
+#: wp-admin/includes/ajax-actions.php:5315
 msgid "Invalid data. Unknown state."
 msgstr "Невірні дані. Невідомий стан."
 
-#: wp-admin/includes/ajax-actions.php:5308
+#: wp-admin/includes/ajax-actions.php:5309
 msgid "Invalid data. No selected item."
 msgstr "Невірні дані. Немає вибраних елементів."
 
@@ -1226,11 +1226,11 @@ msgstr "Знову послати запит підтвердження"
 
 #: wp-admin/includes/class-wp-privacy-requests-table.php:213
 msgid "Delete Requests"
-msgstr "Видалити запити"
+msgstr "Запити на видалення"
 
 #: wp-admin/includes/class-wp-debug-data.php:859
 msgid "Table prefix"
-msgstr "Префікс таблиці"
+msgstr "Префікс таблиць"
 
 #: wp-admin/includes/privacy-tools.php:398
 msgid "Unable to open export file (JSON report) for writing."
@@ -1450,7 +1450,7 @@ msgstr "<a href=\"https://wordpress.org/support/article/using-themes/\">Доку
 msgid "<a href=\"https://developer.wordpress.org/themes/\">Documentation on Theme Development</a>"
 msgstr "<a href=\"https://developer.wordpress.org/themes/\">Документація по створенню тем</a>"
 
-#: wp-admin/comment.php:66 wp-admin/edit-comments.php:194
+#: wp-admin/comment.php:70 wp-admin/edit-comments.php:194
 msgid "<a href=\"https://wordpress.org/support/article/comments-screen/\">Documentation on Comments</a>"
 msgstr "<a href=\"https://wordpress.org/support/article/comments-screen/\">Документація про коментарі</a>"
 
@@ -1986,17 +1986,17 @@ msgid "The authenticity of %s could not be verified as signature verification is
 msgstr "Справжність %s не може бути перевірена, так як можливість перевірки підписів недоступна в цій системі."
 
 #. translators: %s: Eraser friendly name.
-#: wp-admin/includes/ajax-actions.php:5027
+#: wp-admin/includes/ajax-actions.php:5028
 msgid "Eraser callback is not valid: %s."
 msgstr "Зворотній виклик функції стирання невірний: %s."
 
 #. translators: %s: Eraser friendly name.
-#: wp-admin/includes/ajax-actions.php:5017
+#: wp-admin/includes/ajax-actions.php:5018
 msgid "Eraser does not include a callback: %s."
 msgstr "Функція стирання не включає зворотній виклик: %s."
 
-#: wp-admin/includes/ajax-actions.php:4739
-#: wp-admin/includes/ajax-actions.php:4930
+#: wp-admin/includes/ajax-actions.php:4740
+#: wp-admin/includes/ajax-actions.php:4931
 msgid "Sorry, you are not allowed to perform this action."
 msgstr "На жаль, у вас немає доступу для виконання цієї дії."
 
@@ -4042,7 +4042,7 @@ msgid "Report generated for"
 msgstr "Згенеровано звіт для"
 
 #. translators: %s: Exporter array index.
-#: wp-admin/includes/ajax-actions.php:4823
+#: wp-admin/includes/ajax-actions.php:4824
 msgid "Exporter array at index %s does not include a friendly name."
 msgstr "Масив експорту в індексі %s не містить дружньої назви."
 
@@ -4054,72 +4054,72 @@ msgstr "Вибачте, вам не дозволено видаляти дані
 msgid "Sorry, you are not allowed to export personal data on this site."
 msgstr "Вибачте, вам не дозволено експортувати дані на цьому сайті."
 
-#: wp-admin/includes/ajax-actions.php:4990
+#: wp-admin/includes/ajax-actions.php:4991
 msgid "Eraser index is out of range."
 msgstr "Індекс знищувача знаходиться поза межами діапазону."
 
-#: wp-admin/includes/ajax-actions.php:4949
+#: wp-admin/includes/ajax-actions.php:4950
 msgid "Missing eraser index."
 msgstr "Індекс знищувача відсутній."
 
 #. translators: %s: Exporter friendly name.
-#: wp-admin/includes/ajax-actions.php:4874
+#: wp-admin/includes/ajax-actions.php:4875
 msgid "Expected done (boolean) in response array from exporter: %s."
 msgstr "Очікування завершення (булевий) у масиві відповіді від експортера: %s."
 
 #. translators: %s: Exporter friendly name.
-#: wp-admin/includes/ajax-actions.php:4867
+#: wp-admin/includes/ajax-actions.php:4868
 msgid "Expected data array in response array from exporter: %s."
 msgstr "Очікуваний масив даних у масиві відповіді від експортера: %s."
 
 #. translators: %s: Exporter friendly name.
-#: wp-admin/includes/ajax-actions.php:4860
+#: wp-admin/includes/ajax-actions.php:4861
 msgid "Expected data in response array from exporter: %s."
 msgstr "Очікувані дані в масиві відповіді від експортера: %s."
 
 #. translators: %s: Exporter friendly name.
-#: wp-admin/includes/ajax-actions.php:4853
+#: wp-admin/includes/ajax-actions.php:4854
 msgid "Expected response as an array from exporter: %s."
 msgstr "Очікувана відповідь як масив від експортера: %s."
 
 #. translators: %s: Exporter friendly name.
-#: wp-admin/includes/ajax-actions.php:4839
+#: wp-admin/includes/ajax-actions.php:4840
 msgid "Exporter callback is not a valid callback: %s."
 msgstr "Зворотний виклик експортера є недійсним зворотнім викликом: %s."
 
 #. translators: %s: Exporter friendly name.
-#: wp-admin/includes/ajax-actions.php:4832
+#: wp-admin/includes/ajax-actions.php:4833
 msgid "Exporter does not include a callback: %s."
 msgstr "Експонент не включає зворотний виклик: %s."
 
 #. translators: %s: Exporter array index.
-#: wp-admin/includes/ajax-actions.php:4816
+#: wp-admin/includes/ajax-actions.php:4817
 msgid "Expected an array describing the exporter at index %s."
 msgstr "Очікувався масив, що описує експортера за індексом %s."
 
-#: wp-admin/includes/ajax-actions.php:4802
+#: wp-admin/includes/ajax-actions.php:4803
 msgid "Exporter index is out of range."
 msgstr "Індекс експортера знаходиться поза допустимих меж."
 
-#: wp-admin/includes/ajax-actions.php:4798
+#: wp-admin/includes/ajax-actions.php:4799
 msgid "Exporter index cannot be negative."
 msgstr "Індекс експортера не може бути від'ємним."
 
-#: wp-admin/includes/ajax-actions.php:4792
+#: wp-admin/includes/ajax-actions.php:4793
 msgid "An exporter has improperly used the registration filter."
 msgstr "Експортер неправильно використовував реєстраційний фільтр."
 
-#: wp-admin/includes/ajax-actions.php:4763
-#: wp-admin/includes/ajax-actions.php:4955
+#: wp-admin/includes/ajax-actions.php:4764
+#: wp-admin/includes/ajax-actions.php:4956
 msgid "Missing page index."
 msgstr "Відсутній індекс сторінки."
 
-#: wp-admin/includes/ajax-actions.php:4757
+#: wp-admin/includes/ajax-actions.php:4758
 msgid "Missing exporter index."
 msgstr "Відсутній індекс експортера."
 
-#: wp-admin/includes/ajax-actions.php:4748
-#: wp-admin/includes/ajax-actions.php:4939
+#: wp-admin/includes/ajax-actions.php:4749
+#: wp-admin/includes/ajax-actions.php:4940
 msgid "Invalid request type."
 msgstr "Невірний тип запиту."
 
@@ -4281,7 +4281,7 @@ msgstr "Невірний ідентифікатор запиту при ство
 msgid "Unable to generate export file. ZipArchive not available."
 msgstr "Неможливо створити файл експорту. ZipArchive недоступний."
 
-#: wp-admin/includes/ajax-actions.php:4753
+#: wp-admin/includes/ajax-actions.php:4754
 msgid "A valid email address must be given."
 msgstr "Потрібна дійсна електронна адреса."
 
@@ -4364,61 +4364,61 @@ msgstr "Запит на підтвердження успішно надісла
 msgid "Unable to initiate confirmation request."
 msgstr "Неможливо ініціювати запит на підтвердження."
 
-#: wp-admin/includes/ajax-actions.php:4735
-#: wp-admin/includes/ajax-actions.php:4925
+#: wp-admin/includes/ajax-actions.php:4736
+#: wp-admin/includes/ajax-actions.php:4926
 msgid "Invalid request ID."
 msgstr "Невірний ID запиту."
 
 #. translators: 1: Eraser friendly name, 2: Eraser array index.
-#: wp-admin/includes/ajax-actions.php:5099
+#: wp-admin/includes/ajax-actions.php:5100
 msgid "Expected done flag in response array from %1$s eraser (index %2$d)."
 msgstr "Очікується статус виконання у масиві відповіді від функції знищувача %1$s (індекс %2$d)."
 
 #. translators: 1: Eraser friendly name, 2: Eraser array index.
-#: wp-admin/includes/ajax-actions.php:5088
+#: wp-admin/includes/ajax-actions.php:5089
 msgid "Expected messages key to reference an array in response array from %1$s eraser (index %2$d)."
 msgstr "Очікується ключ повідомлення з посиланням на масив у масиві відповіді від функції знищувача %1$s (індекс %2$d)."
 
 #. translators: 1: Eraser friendly name, 2: Eraser array index.
-#: wp-admin/includes/ajax-actions.php:5077
+#: wp-admin/includes/ajax-actions.php:5078
 msgid "Expected messages key in response array from %1$s eraser (index %2$d)."
 msgstr "Очікується ключ повідомлення у масиві відповіді від функції знищувача %1$s (індекс %2$d)."
 
 #. translators: 1: Eraser friendly name, 2: Eraser array index.
-#: wp-admin/includes/ajax-actions.php:5066
+#: wp-admin/includes/ajax-actions.php:5067
 msgid "Expected items_retained key in response array from %1$s eraser (index %2$d)."
 msgstr "Очікується ключ items_retained у масиві відповіді від функції знищувача %1$s (індекс %2$d)."
 
 #. translators: 1: Eraser friendly name, 2: Eraser array index.
-#: wp-admin/includes/ajax-actions.php:5055
+#: wp-admin/includes/ajax-actions.php:5056
 msgid "Expected items_removed key in response array from %1$s eraser (index %2$d)."
 msgstr "Очікується ключ items_removed у масиві відповіді від функції знищувача %1$s (індекс %2$d)."
 
 #. translators: 1: Eraser friendly name, 2: Eraser array index.
-#: wp-admin/includes/ajax-actions.php:5044
+#: wp-admin/includes/ajax-actions.php:5045
 msgid "Did not receive array from %1$s eraser (index %2$d)."
 msgstr "Не отримано масив від функції знищувача %1$s (індекс %2$d)."
 
 #. translators: %d: Eraser array index.
-#: wp-admin/includes/ajax-actions.php:5008
+#: wp-admin/includes/ajax-actions.php:5009
 msgid "Eraser array at index %d does not include a friendly name."
 msgstr "Масив функції знищувача за індексом %d не містить імені користувача."
 
 #. translators: %d: Eraser array index.
-#: wp-admin/includes/ajax-actions.php:5003
+#: wp-admin/includes/ajax-actions.php:5004
 msgid "Expected an array describing the eraser at index %d."
 msgstr "Очікується масив опису функції знищувача за індексом %d."
 
-#: wp-admin/includes/ajax-actions.php:4806
-#: wp-admin/includes/ajax-actions.php:4994
+#: wp-admin/includes/ajax-actions.php:4807
+#: wp-admin/includes/ajax-actions.php:4995
 msgid "Page index cannot be less than one."
 msgstr "Індекс сторінки не може бути менший за одиницю."
 
-#: wp-admin/includes/ajax-actions.php:4986
+#: wp-admin/includes/ajax-actions.php:4987
 msgid "Eraser index cannot be less than one."
 msgstr "Індекс знищувача не може бути меншим за одиницю."
 
-#: wp-admin/includes/ajax-actions.php:4945
+#: wp-admin/includes/ajax-actions.php:4946
 msgid "Invalid email address in request."
 msgstr "Невірна email адреса у запиті."
 
@@ -5033,7 +5033,7 @@ msgstr "Повторювати"
 #: wp-admin/link-manager.php:79 wp-admin/options-writing.php:53
 #: wp-admin/includes/class-custom-background.php:100
 #: wp-admin/includes/class-custom-image-header.php:135 wp-admin/my-sites.php:52
-#: wp-admin/options-general.php:49 wp-admin/comment.php:67
+#: wp-admin/options-general.php:49 wp-admin/comment.php:71
 #: wp-admin/theme-editor.php:55 wp-admin/plugin-editor.php:144
 #: wp-admin/nav-menus.php:659 wp-admin/update-core.php:847
 #: wp-admin/options-permalink.php:62 wp-admin/user-new.php:269
@@ -5167,7 +5167,7 @@ msgstr "Підтвердити використання потенційно с�
 msgid "Sorry, you are not allowed to edit this changeset."
 msgstr "На жаль, вам не дозволено редагувати цей набір змін."
 
-#: wp-admin/includes/ajax-actions.php:4153 wp-admin/update.php:202
+#: wp-admin/includes/ajax-actions.php:4154 wp-admin/update.php:202
 #: wp-admin/update.php:223
 msgid "Sorry, you are not allowed to update themes for this site."
 msgstr "На жаль, вам не дозволено оновлювати теми цього сайту."
@@ -5390,38 +5390,38 @@ msgstr "На жаль, вам не дозволено редагувати по�
 msgid "Sorry, you are not allowed to manage privacy on this site."
 msgstr "На жаль, вам не дозволено керувати налаштуваннями приватності на цьому сайті."
 
-#: wp-admin/includes/ajax-actions.php:4578
+#: wp-admin/includes/ajax-actions.php:4579
 msgid "Plugin could not be deleted."
 msgstr "Не вдалося видалити плагін."
 
-#: wp-admin/includes/ajax-actions.php:4432 wp-admin/update.php:29
+#: wp-admin/includes/ajax-actions.php:4433 wp-admin/update.php:29
 #: wp-admin/update.php:57 wp-admin/update.php:79
 msgid "Sorry, you are not allowed to update plugins for this site."
 msgstr "На жаль, вам не дозволено оновлювати плагіни цього сайту."
 
-#: wp-admin/includes/ajax-actions.php:4308
-#: wp-admin/includes/ajax-actions.php:4417
-#: wp-admin/includes/ajax-actions.php:4525
+#: wp-admin/includes/ajax-actions.php:4309
+#: wp-admin/includes/ajax-actions.php:4418
+#: wp-admin/includes/ajax-actions.php:4526
 msgid "No plugin specified."
 msgstr "Не вказано плагін."
 
-#: wp-admin/includes/ajax-actions.php:4284
+#: wp-admin/includes/ajax-actions.php:4285
 msgid "Theme could not be deleted."
 msgstr "Тему не можна видалити."
 
-#: wp-admin/includes/ajax-actions.php:4246
+#: wp-admin/includes/ajax-actions.php:4247
 msgid "Sorry, you are not allowed to delete themes on this site."
 msgstr "На жаль, вам не дозволено видаляти теми на цьому сайті."
 
-#: wp-admin/includes/ajax-actions.php:4029 wp-admin/update.php:251
+#: wp-admin/includes/ajax-actions.php:4030 wp-admin/update.php:251
 #: wp-admin/update.php:291 wp-admin/update.php:324
 #: wp-admin/theme-install.php:16
 msgid "Sorry, you are not allowed to install themes on this site."
 msgstr "На жаль, вам не дозволено встановлювати теми на цьому сайті."
 
-#: wp-admin/includes/ajax-actions.php:4016
-#: wp-admin/includes/ajax-actions.php:4139
-#: wp-admin/includes/ajax-actions.php:4234
+#: wp-admin/includes/ajax-actions.php:4017
+#: wp-admin/includes/ajax-actions.php:4140
+#: wp-admin/includes/ajax-actions.php:4235
 msgid "No theme specified."
 msgstr "Тему не вказано."
 
@@ -6244,7 +6244,7 @@ msgstr "Ви обрали видалити користувача зі всіх 
 
 #: wp-admin/includes/media.php:984
 msgid "Invalid image URL."
-msgstr "Невірне посилання зображення."
+msgstr "Невірний URL зображення"
 
 #: wp-admin/includes/file.php:17
 msgid "Theme Header"
@@ -6339,7 +6339,7 @@ msgstr "Не вдалося ініціалізувати сесію підсис
 #: wp-admin/includes/class-wp-comments-list-table.php:462
 msgctxt "column name"
 msgid "Submitted on"
-msgstr "Відправлено на"
+msgstr "Відправлено"
 
 #. translators: %s: Number of comments.
 #: wp-admin/includes/class-wp-comments-list-table.php:275
@@ -6482,7 +6482,7 @@ msgstr "Коментарі (%s)"
 msgid "Comments (%1$s) on &#8220;%2$s&#8221;"
 msgstr "Коментарі (%1$s) до &#8220;%2$s&#8221;"
 
-#: wp-admin/includes/ajax-actions.php:5336
+#: wp-admin/includes/ajax-actions.php:5337
 msgid "Sorry, you are not allowed to modify themes."
 msgstr "На жаль, вам не дозволено редагувати теми."
 
@@ -6573,7 +6573,7 @@ msgstr[0] "%s коментар"
 msgstr[1] "%s коментарі"
 msgstr[2] "%s коментарів"
 
-#: wp-admin/includes/ajax-actions.php:3876
+#: wp-admin/includes/ajax-actions.php:3877
 msgid "Image could not be processed."
 msgstr "Зображення не може бути оброблене."
 
@@ -6945,13 +6945,13 @@ msgstr ""
 msgid "M j, Y @ H:i"
 msgstr "d.m.Y о H:i"
 
-#: wp-admin/comment.php:208
+#: wp-admin/comment.php:212
 msgid "Submitted on"
 msgstr "Відправлено"
 
 #. translators: Column name or table row header.
 #: wp-admin/includes/class-wp-comments-list-table.php:459
-#: wp-admin/comment.php:182
+#: wp-admin/comment.php:186
 msgid "In response to"
 msgstr "У відповідь на"
 
@@ -7067,19 +7067,19 @@ msgid "Filter by comment type"
 msgstr "Фільтр по типу коментарів"
 
 #. translators: %s: User's display name.
-#: wp-admin/includes/ajax-actions.php:3851
+#: wp-admin/includes/ajax-actions.php:3852
 msgid "%s has been logged out."
 msgstr "Сесія користувача %s завершена."
 
-#: wp-admin/includes/ajax-actions.php:3847
+#: wp-admin/includes/ajax-actions.php:3848
 msgid "You are now logged out everywhere else."
 msgstr "Ваша сесія завершена всюди."
 
-#: wp-admin/includes/ajax-actions.php:3838
+#: wp-admin/includes/ajax-actions.php:3839
 msgid "Could not log out user sessions. Please try again."
 msgstr "Не вдалося завершити сесії користувача. Будь ласка, спробуйте ще раз."
 
-#: wp-admin/includes/ajax-actions.php:3725
+#: wp-admin/includes/ajax-actions.php:3726
 msgid "This preview is unavailable in the editor."
 msgstr "Цей попередній перегляд недоступний в редакторі."
 
@@ -7276,7 +7276,7 @@ msgid "Beta Testing"
 msgstr "Бета-тестування"
 
 #. translators: %s: URL that could not be embedded.
-#: wp-admin/includes/ajax-actions.php:3691
+#: wp-admin/includes/ajax-actions.php:3692
 msgid "%s failed to embed."
 msgstr "Не вдалося вставити %s."
 
@@ -9969,7 +9969,7 @@ msgstr "У меню навігації зліва розташовані пос�
 #: wp-admin/includes/class-custom-background.php:88
 #: wp-admin/includes/ms.php:1135 wp-admin/includes/class-wp-screen.php:853
 #: wp-admin/includes/class-custom-image-header.php:97 wp-admin/my-sites.php:43
-#: wp-admin/options-general.php:41 wp-admin/comment.php:57
+#: wp-admin/options-general.php:41 wp-admin/comment.php:61
 #: wp-admin/theme-editor.php:27 wp-admin/plugin-editor.php:124
 #: wp-admin/nav-menus.php:609 wp-admin/nav-menus.php:650
 #: wp-admin/update-core.php:806 wp-admin/options-permalink.php:22
@@ -10060,7 +10060,7 @@ msgstr "Ви не можете видаляти користувачів."
 msgid "Search results for &#8220;%s&#8221;"
 msgstr "Результати пошуку для &#8220;%s&#8221;"
 
-#: wp-admin/comment.php:162 wp-admin/theme-editor.php:305
+#: wp-admin/comment.php:166 wp-admin/theme-editor.php:305
 #: wp-admin/plugins.php:342 wp-admin/plugins.php:348
 #: wp-admin/includes/network.php:444 wp-admin/includes/network.php:452
 #: wp-admin/includes/network.php:460 wp-admin/network/themes.php:137
@@ -10107,8 +10107,8 @@ msgstr "Супер-адмін"
 #: wp-admin/includes/class-wp-debug-data.php:1275
 #: wp-admin/includes/class-wp-plugins-list-table.php:1018
 #: wp-admin/includes/update.php:231 wp-admin/includes/update.php:271
-#: wp-admin/includes/ajax-actions.php:4442
-#: wp-admin/includes/ajax-actions.php:4485
+#: wp-admin/includes/ajax-actions.php:4443
+#: wp-admin/includes/ajax-actions.php:4486
 #: wp-admin/includes/class-wp-ms-themes-list-table.php:713
 msgid "Version %s"
 msgstr "Версія %s"
@@ -10175,7 +10175,7 @@ msgstr "Налаштування збережено."
 #: wp-admin/includes/class-custom-background.php:98
 #: wp-admin/includes/ms.php:1157
 #: wp-admin/includes/class-custom-image-header.php:133 wp-admin/my-sites.php:50
-#: wp-admin/options-general.php:47 wp-admin/comment.php:65
+#: wp-admin/options-general.php:47 wp-admin/comment.php:69
 #: wp-admin/theme-editor.php:50 wp-admin/plugin-editor.php:141
 #: wp-admin/nav-menus.php:657 wp-admin/update-core.php:844
 #: wp-admin/options-permalink.php:59 wp-admin/user-new.php:267
@@ -10470,7 +10470,7 @@ msgstr "%1$s з %2$s"
 msgid "%s Page Template"
 msgstr "Шаблон сторінки «%s»"
 
-#: wp-admin/includes/ajax-actions.php:4547 wp-admin/plugins.php:622
+#: wp-admin/includes/ajax-actions.php:4548 wp-admin/plugins.php:622
 msgid "You cannot delete a plugin while it is active on the main site."
 msgstr "Ви не можете видалити плагін, поки він діє на основному сайті."
 
@@ -10618,7 +10618,7 @@ msgstr "Тема оновлена успішно."
 
 #: wp-admin/includes/class-theme-upgrader.php:63
 #: wp-admin/includes/class-theme-upgrader.php:100
-#: wp-admin/includes/ajax-actions.php:4213
+#: wp-admin/includes/ajax-actions.php:4214
 msgid "Theme update failed."
 msgstr "Оновлення теми не вдалося."
 
@@ -10629,7 +10629,7 @@ msgstr "Плагін успішно оновлений."
 
 #: wp-admin/includes/class-plugin-upgrader.php:64
 #: wp-admin/includes/class-plugin-upgrader.php:91
-#: wp-admin/includes/ajax-actions.php:4504
+#: wp-admin/includes/ajax-actions.php:4505
 msgid "Plugin update failed."
 msgstr "Оновлення плагіну не вдалося."
 
@@ -10976,11 +10976,11 @@ msgstr "Обов'язкові поля вказані; інші необов'я�
 msgid "Your username cannot be changed, but you can use other fields to enter your real name or a nickname, and change which name to display on your posts."
 msgstr "Ім'я користувача змінити не можна, однак можна використовувати інші поля, щоб ввести ваше справжнє ім'я або нік, а також вибрати ім'я, що відображається поряд з вашими записами."
 
-#: wp-admin/comment.php:60
+#: wp-admin/comment.php:64
 msgid "You can also moderate the comment from this screen using the Status box, where you can also change the timestamp of the comment."
 msgstr "Ви також можете узгодити чи відхилити коментар на цьому екрані з допомогою блоку «Статус», де можна змінити і час додавання коментаря."
 
-#: wp-admin/comment.php:59
+#: wp-admin/comment.php:63
 msgid "You can edit the information left in a comment if needed. This is often useful when you notice that a commenter has made a typographical error."
 msgstr "Ви можете редагувати інформацію, залишену у коментарі, якщо треба. Це корисно, наприклад, коли коментатор припустився орфографічної помилки."
 
@@ -11270,7 +11270,7 @@ msgid "Clear"
 msgstr "Очистити"
 
 #: wp-admin/includes/class-wp-comments-list-table.php:362
-#: wp-admin/comment.php:128
+#: wp-admin/comment.php:132
 msgctxt "comment"
 msgid "Mark as spam"
 msgstr "Позначити як спам"
@@ -11778,19 +11778,19 @@ msgstr "Цей коментар вже в кошику."
 msgid "This comment is already approved."
 msgstr "Цей коментар вже схвалено."
 
-#: wp-admin/comment.php:154
+#: wp-admin/comment.php:158
 msgid "This comment is currently in the Trash."
 msgstr "Цей коментар наразі в кошику."
 
-#: wp-admin/comment.php:151
+#: wp-admin/comment.php:155
 msgid "This comment is currently marked as spam."
 msgstr "Цей коментар вже позначено як спам."
 
-#: wp-admin/comment.php:148
+#: wp-admin/comment.php:152
 msgid "This comment is currently approved."
 msgstr "Цей коментар наразі схвалено."
 
-#: wp-admin/comment.php:95
+#: wp-admin/comment.php:99
 msgid "Moderate Comment"
 msgstr "Модерувати коментар"
 
@@ -12253,7 +12253,7 @@ msgstr "Файли плагінів"
 msgid "Select plugin to edit:"
 msgstr "Оберіть плагін для редагування:"
 
-#: wp-admin/includes/ajax-actions.php:4715 wp-admin/theme-editor.php:189
+#: wp-admin/includes/ajax-actions.php:4716 wp-admin/theme-editor.php:189
 #: wp-admin/plugin-editor.php:184
 msgid "File edited successfully."
 msgstr "Файл успішно відредаговано."
@@ -14526,7 +14526,7 @@ msgstr "Оновити коментар"
 
 #. translators: 1: Date of last edit, 2: Time of last edit.
 #. translators: 1: Post edited date, 2: Post edited time.
-#: wp-admin/includes/ajax-actions.php:2815 wp-admin/edit-form-advanced.php:628
+#: wp-admin/includes/ajax-actions.php:2816 wp-admin/edit-form-advanced.php:628
 msgid "Last edited on %1$s at %2$s"
 msgstr "Востаннє редаговано %1$s о %2$s"
 
@@ -14534,7 +14534,7 @@ msgstr "Востаннє редаговано %1$s о %2$s"
 #. edit.
 #. translators: 1: Name of most recent post author, 2: Post edited date, 3:
 #. Post edited time.
-#: wp-admin/includes/ajax-actions.php:2812 wp-admin/edit-form-advanced.php:625
+#: wp-admin/includes/ajax-actions.php:2813 wp-admin/edit-form-advanced.php:625
 msgid "Last edited by %1$s on %2$s at %3$s"
 msgstr "Востаннє редаговано: %1$s, %2$s о %3$s"
 
@@ -14625,7 +14625,7 @@ msgstr "Пошук коментарів"
 
 #: wp-admin/edit-form-comment.php:102
 msgid "Approved"
-msgstr "Схвалено"
+msgstr "Схвалені"
 
 #. translators: %s: Number of comments.
 #: wp-admin/edit-comments.php:300
@@ -14743,44 +14743,44 @@ msgstr "Фон оновлено. <a href=\"%s\">Переглянути сайт<
 msgid "Custom Background"
 msgstr "Довільний фон"
 
-#: wp-admin/comment.php:363
+#: wp-admin/comment.php:367
 msgid "Unknown action."
 msgstr "Невідома дія."
 
-#: wp-admin/comment.php:140
+#: wp-admin/comment.php:144
 msgid "Approve comment"
 msgstr "Схвалити коментар"
 
-#: wp-admin/comment.php:139
+#: wp-admin/comment.php:143
 msgid "You are about to approve the following comment:"
 msgstr "Ви збираєтеся схвалити наступний коментар:"
 
-#: wp-admin/comment.php:136
+#: wp-admin/comment.php:140
 msgid "Permanently delete comment"
 msgstr "Остаточно видалити коментар"
 
-#: wp-admin/comment.php:135
+#: wp-admin/comment.php:139
 msgid "You are about to delete the following comment:"
 msgstr "Ви збираєтесь видалити наступний коментар:"
 
-#: wp-admin/comment.php:131
+#: wp-admin/comment.php:135
 msgid "You are about to move the following comment to the Trash:"
 msgstr "Ви збираєтесь перемістити наступний коментар до кошика:"
 
-#: wp-admin/comment.php:127
+#: wp-admin/comment.php:131
 msgid "You are about to mark the following comment as spam:"
 msgstr "Ви збираєтесь позначити наступний коментар як спам:"
 
-#: wp-admin/comment.php:82
+#: wp-admin/comment.php:86
 msgid "This comment is in the Trash. Please move it out of the Trash if you want to edit it."
 msgstr "Цей коментар знаходиться в кошику. Будь ласка, відновіть його, якщо хочете редагувати."
 
-#: wp-admin/includes/comment.php:55 wp-admin/comment.php:275
+#: wp-admin/includes/comment.php:55 wp-admin/comment.php:279
 #: wp-admin/edit-comments.php:253
 msgid "Sorry, you are not allowed to edit comments on this post."
 msgstr "На жаль, вам не дозволено редагувати коментарі до цього запису."
 
-#: wp-admin/includes/template.php:453 wp-admin/comment.php:52
+#: wp-admin/includes/template.php:453 wp-admin/comment.php:56
 #: wp-admin/edit-form-comment.php:17
 msgid "Edit Comment"
 msgstr "Редагувати коментар"

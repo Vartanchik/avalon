@@ -206,18 +206,21 @@ function miaittalonni_sticky_label() {
 function miaittalonni_header_logo() {
 	$logo = miaittalonni_get_site_title_by_type( get_theme_mod( 'header_logo_type', miaittalonni_theme()->customizer->get_default( 'header_logo_type' ) ) );
 
-	if ( is_front_page() && is_home() ) {
-		$tag = 'h1';
-	} else {
-		$tag = 'div';
-	}
-
 	$format = apply_filters(
 		'miaittalonni_header_logo_format',
 		'<%1$s class="site-logo"><a class="site-logo__link" href="%2$s" rel="home">%3$s</a></%1$s>'
 	);
-
-	printf( $format, $tag, esc_url( home_url( '/' ) ), $logo );
+	
+	$formatWithoutLink = apply_filters(
+		'miaittalonni_header_logo_format',
+		'<%1$s class="site-logo">%2$s</%1$s>'
+	);
+	
+	if ( is_front_page() || is_home() ) {
+		printf( $formatWithoutLink, 'h1', $logo );
+	} else {
+		printf( $format, 'div', esc_url( home_url( '/' ) ), $logo );
+	}
 }
 
 /**
